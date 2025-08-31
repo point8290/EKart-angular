@@ -1,0 +1,39 @@
+<app-header (search)="onSearch($event)"></app-header>
+<div class="category-bar-wrapper">
+  <button class="cat-nav prev" (click)="scrollCategoryBar('prev')">
+    &#10094;
+  </button>
+  <div class="category-bar" #categoryBar>
+    <ng-container *ngFor="let category of categories; let i = index">
+      <button
+        (click)="selectCategory(category)"
+        [class.selected]="isCategorySelected(category)"
+      >
+        {{ category.name }}
+      </button>
+    </ng-container>
+  </div>
+  <button class="cat-nav next" (click)="scrollCategoryBar('next')">
+    &#10095;
+  </button>
+</div>
+
+<div class="banner-slideshow">
+  <button class="slide-nav prev" (click)="prevBanner()">&#10094;</button>
+  <img
+    [src]="banners[currentBanner].image"
+    [alt]="banners[currentBanner].alt"
+  />
+  <button class="slide-nav next" (click)="nextBanner()">&#10095;</button>
+  <div class="slide-dots">
+    <span
+      *ngFor="let banner of banners; let i = index"
+      [class.active]="i === currentBanner"
+      (click)="goToBanner(i)"
+    ></span>
+  </div>
+</div>
+
+<div class="products-section">
+  <app-product-list [products]="filteredProducts"></app-product-list>
+</div>

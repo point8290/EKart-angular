@@ -1,0 +1,1326 @@
+{
+  "categories": [
+    { "id": 1, "name": "Electronics" },
+    { "id": 2, "name": "Clothing" },
+    { "id": 3, "name": "Home & Kitchen" },
+    { "id": 4, "name": "Books" },
+    { "id": 5, "name": "Toys & Games" },
+    { "id": 6, "name": "Sports & Outdoors" },
+    { "id": 7, "name": "Beauty & Personal Care" },
+    { "id": 8, "name": "Automotive" },
+    { "id": 9, "name": "Health & Wellness" },
+    { "id": 10, "name": "Jewelry" },
+    { "id": 11, "name": "Shoes" },
+    { "id": 12, "name": "Grocery" },
+    { "id": 13, "name": "Office Supplies" },
+    { "id": 14, "name": "Garden & Outdoor" },
+    { "id": 15, "name": "Pet Supplies" },
+    { "id": 16, "name": "Baby Products" },
+    { "id": 17, "name": "Music & Instruments" },
+    { "id": 18, "name": "Video Games" },
+    { "id": 19, "name": "Furniture" },
+    { "id": 20, "name": "Tools & Home Improvement" }
+  ],
+  "products": [
+    {
+      "categoryId": 1,
+      "items": [
+        {
+          "id": 101,
+          "name": "Smartphone",
+          "image": "101_unsplash_1.jpg",
+          "imagePath": "assets/product_images/101_unsplash_1.jpg"
+        },
+        {
+          "id": 102,
+          "name": "Laptop",
+          "image": "102_unsplash_1.jpg",
+          "imagePath": "assets/product_images/102_unsplash_1.jpg"
+        },
+        {
+          "id": 103,
+          "name": "Bluetooth Headphones",
+          "image": "103_unsplash_1.jpg",
+          "imagePath": "assets/product_images/103_unsplash_1.jpg"
+        },
+        {
+          "id": 104,
+          "name": "Smartwatch",
+          "image": "104_unsplash_1.jpg",
+          "imagePath": "assets/product_images/104_unsplash_1.jpg"
+        },
+        {
+          "id": 105,
+          "name": "Tablet",
+          "image": "105_unsplash_1.jpg",
+          "imagePath": "assets/product_images/105_unsplash_1.jpg"
+        },
+        {
+          "id": 106,
+          "name": "Wireless Charger",
+          "image": "106_unsplash_1.jpg",
+          "imagePath": "assets/product_images/106_unsplash_1.jpg"
+        },
+        {
+          "id": 107,
+          "name": "Digital Camera",
+          "image": "107_unsplash_1.jpg",
+          "imagePath": "assets/product_images/107_unsplash_1.jpg"
+        },
+        {
+          "id": 108,
+          "name": "Portable Speaker",
+          "image": "108_unsplash_1.jpg",
+          "imagePath": "assets/product_images/108_unsplash_1.jpg"
+        },
+        {
+          "id": 109,
+          "name": "External Hard Drive",
+          "image": "109_unsplash_1.jpg",
+          "imagePath": "assets/product_images/109_unsplash_1.jpg"
+        },
+        {
+          "id": 110,
+          "name": "Action Camera",
+          "image": "110_unsplash_1.jpg",
+          "imagePath": "assets/product_images/110_unsplash_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 2,
+      "items": [
+        {
+          "id": 201,
+          "name": "Men's T-Shirt",
+          "image": "201_unsplash_1.jpg",
+          "imagePath": "assets/product_images/201_unsplash_1.jpg"
+        },
+        {
+          "id": 202,
+          "name": "Women's Jeans",
+          "image": "202_unsplash_1.jpg",
+          "imagePath": "assets/product_images/202_unsplash_1.jpg"
+        },
+        {
+          "id": 203,
+          "name": "Jacket",
+          "image": "203_unsplash_1.jpg",
+          "imagePath": "assets/product_images/203_unsplash_1.jpg"
+        },
+        {
+          "id": 204,
+          "name": "Dress",
+          "image": "204_unsplash_1.jpg",
+          "imagePath": "assets/product_images/204_unsplash_1.jpg"
+        },
+        {
+          "id": 205,
+          "name": "Sweater",
+          "image": "205_unsplash_1.jpg",
+          "imagePath": "assets/product_images/205_unsplash_1.jpg"
+        },
+        {
+          "id": 206,
+          "name": "Shorts",
+          "image": "206_unsplash_1.jpg",
+          "imagePath": "assets/product_images/206_unsplash_1.jpg"
+        },
+        {
+          "id": 207,
+          "name": "Skirt",
+          "image": "207_pexels_1.jpg",
+          "imagePath": "assets/product_images/207_pexels_1.jpg"
+        },
+        {
+          "id": 208,
+          "name": "Blazer",
+          "image": "208_pexels_1.jpg",
+          "imagePath": "assets/product_images/208_pexels_1.jpg"
+        },
+        {
+          "id": 209,
+          "name": "Socks",
+          "image": "209_unsplash_1.jpg",
+          "imagePath": "assets/product_images/209_unsplash_1.jpg"
+        },
+        {
+          "id": 210,
+          "name": "Scarf",
+          "image": "210_unsplash_1.jpg",
+          "imagePath": "assets/product_images/210_unsplash_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 3,
+      "items": [
+        {
+          "id": 301,
+          "name": "Cookware Set",
+          "image": "301_unsplash_1.jpg",
+          "imagePath": "assets/product_images/301_unsplash_1.jpg"
+        },
+        {
+          "id": 302,
+          "name": "Blender",
+          "image": "302_unsplash_1.jpg",
+          "imagePath": "assets/product_images/302_unsplash_1.jpg"
+        },
+        {
+          "id": 303,
+          "name": "Coffee Maker",
+          "image": "303_unsplash_1.jpg",
+          "imagePath": "assets/product_images/303_unsplash_1.jpg"
+        },
+        {
+          "id": 304,
+          "name": "Vacuum Cleaner",
+          "image": "304_unsplash_1.jpg",
+          "imagePath": "assets/product_images/304_unsplash_1.jpg"
+        },
+        {
+          "id": 305,
+          "name": "Air Fryer",
+          "image": "305_unsplash_1.jpg",
+          "imagePath": "assets/product_images/305_unsplash_1.jpg"
+        },
+        {
+          "id": 306,
+          "name": "Toaster",
+          "image": "306_unsplash_1.jpg",
+          "imagePath": "assets/product_images/306_unsplash_1.jpg"
+        },
+        {
+          "id": 307,
+          "name": "Microwave Oven",
+          "image": "307_unsplash_1.jpg",
+          "imagePath": "assets/product_images/307_unsplash_1.jpg"
+        },
+        {
+          "id": 308,
+          "name": "Dinnerware Set",
+          "image": "308_unsplash_1.jpg",
+          "imagePath": "assets/product_images/308_unsplash_1.jpg"
+        },
+        {
+          "id": 309,
+          "name": "Cutlery Set",
+          "image": "309_unsplash_1.jpg",
+          "imagePath": "assets/product_images/309_unsplash_1.jpg"
+        },
+        {
+          "id": 310,
+          "name": "Pressure Cooker",
+          "image": "310_unsplash_1.jpg",
+          "imagePath": "assets/product_images/310_unsplash_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 4,
+      "items": [
+        {
+          "id": 401,
+          "name": "Fiction Novel",
+          "image": "401_unsplash_1.jpg",
+          "imagePath": "assets/product_images/401_unsplash_1.jpg"
+        },
+        {
+          "id": 402,
+          "name": "Science Textbook",
+          "image": "402_unsplash_1.jpg",
+          "imagePath": "assets/product_images/402_unsplash_1.jpg"
+        },
+        {
+          "id": 403,
+          "name": "Cookbook",
+          "image": "403_unsplash_1.jpg",
+          "imagePath": "assets/product_images/403_unsplash_1.jpg"
+        },
+        {
+          "id": 404,
+          "name": "Children's Book",
+          "image": "404_unsplash_1.jpg",
+          "imagePath": "assets/product_images/404_unsplash_1.jpg"
+        },
+        {
+          "id": 405,
+          "name": "Biography",
+          "image": "405_unsplash_1.jpg",
+          "imagePath": "assets/product_images/405_unsplash_1.jpg"
+        },
+        {
+          "id": 406,
+          "name": "Self-Help Book",
+          "image": "406_unsplash_1.jpg",
+          "imagePath": "assets/product_images/406_unsplash_1.jpg"
+        },
+        {
+          "id": 407,
+          "name": "Travel Guide",
+          "image": "407_unsplash_1.jpg",
+          "imagePath": "assets/product_images/407_unsplash_1.jpg"
+        },
+        {
+          "id": 408,
+          "name": "Mystery Novel",
+          "image": "408_unsplash_1.jpg",
+          "imagePath": "assets/product_images/408_unsplash_1.jpg"
+        },
+        {
+          "id": 409,
+          "name": "Graphic Novel",
+          "image": "409_unsplash_1.jpg",
+          "imagePath": "assets/product_images/409_unsplash_1.jpg"
+        },
+        {
+          "id": 410,
+          "name": "Poetry Book",
+          "image": "410_unsplash_1.jpg",
+          "imagePath": "assets/product_images/410_unsplash_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 5,
+      "items": [
+        {
+          "id": 501,
+          "name": "Board Game",
+          "image": "501_unsplash_1.jpg",
+          "imagePath": "assets/product_images/501_unsplash_1.jpg"
+        },
+        {
+          "id": 502,
+          "name": "Puzzle",
+          "image": "502_unsplash_1.jpg",
+          "imagePath": "assets/product_images/502_unsplash_1.jpg"
+        },
+        {
+          "id": 503,
+          "name": "Action Figure",
+          "image": "503_unsplash_1.jpg",
+          "imagePath": "assets/product_images/503_unsplash_1.jpg"
+        },
+        {
+          "id": 504,
+          "name": "Doll",
+          "image": "504_unsplash_1.jpg",
+          "imagePath": "assets/product_images/504_unsplash_1.jpg"
+        },
+        {
+          "id": 505,
+          "name": "Building Blocks",
+          "image": "505_unsplash_1.jpg",
+          "imagePath": "assets/product_images/505_unsplash_1.jpg"
+        },
+        {
+          "id": 506,
+          "name": "Remote Control Car",
+          "image": "506_unsplash_1.jpg",
+          "imagePath": "assets/product_images/506_unsplash_1.jpg"
+        },
+        {
+          "id": 507,
+          "name": "Plush Toy",
+          "image": "507_unsplash_1.jpg",
+          "imagePath": "assets/product_images/507_unsplash_1.jpg"
+        },
+        {
+          "id": 508,
+          "name": "Card Game",
+          "image": "508_unsplash_1.jpg",
+          "imagePath": "assets/product_images/508_unsplash_1.jpg"
+        },
+        {
+          "id": 509,
+          "name": "Educational Toy",
+          "image": "509_unsplash_1.jpg",
+          "imagePath": "assets/product_images/509_unsplash_1.jpg"
+        },
+        {
+          "id": 510,
+          "name": "Yo-Yo",
+          "image": "510_unsplash_1.jpg",
+          "imagePath": "assets/product_images/510_unsplash_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 6,
+      "items": [
+        {
+          "id": 601,
+          "name": "Yoga Mat",
+          "image": "601_pexels_1.jpg",
+          "imagePath": "assets/product_images/601_pexels_1.jpg"
+        },
+        {
+          "id": 602,
+          "name": "Dumbbells",
+          "image": "602_pexels_1.jpg",
+          "imagePath": "assets/product_images/602_pexels_1.jpg"
+        },
+        {
+          "id": 603,
+          "name": "Tennis Racket",
+          "image": "603_pexels_1.jpg",
+          "imagePath": "assets/product_images/603_pexels_1.jpg"
+        },
+        {
+          "id": 604,
+          "name": "Football",
+          "image": "604_pexels_1.jpg",
+          "imagePath": "assets/product_images/604_pexels_1.jpg"
+        },
+        {
+          "id": 605,
+          "name": "Basketball",
+          "image": "605_pexels_1.jpg",
+          "imagePath": "assets/product_images/605_pexels_1.jpg"
+        },
+        {
+          "id": 606,
+          "name": "Camping Tent",
+          "image": "606_pexels_1.jpg",
+          "imagePath": "assets/product_images/606_pexels_1.jpg"
+        },
+        {
+          "id": 607,
+          "name": "Sleeping Bag",
+          "image": "607_pexels_1.jpg",
+          "imagePath": "assets/product_images/607_pexels_1.jpg"
+        },
+        {
+          "id": 608,
+          "name": "Water Bottle",
+          "image": "608_pexels_1.jpg",
+          "imagePath": "assets/product_images/608_pexels_1.jpg"
+        },
+        {
+          "id": 609,
+          "name": "Cycling Helmet",
+          "image": "609_pexels_1.jpg",
+          "imagePath": "assets/product_images/609_pexels_1.jpg"
+        },
+        {
+          "id": 610,
+          "name": "Fitness Tracker",
+          "image": "610_pexels_1.jpg",
+          "imagePath": "assets/product_images/610_pexels_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 7,
+      "items": [
+        {
+          "id": 701,
+          "name": "Shampoo",
+          "image": "701_pexels_1.jpg",
+          "imagePath": "assets/product_images/701_pexels_1.jpg"
+        },
+        {
+          "id": 702,
+          "name": "Conditioner",
+          "image": "702_pexels_1.jpg",
+          "imagePath": "assets/product_images/702_pexels_1.jpg"
+        },
+        {
+          "id": 703,
+          "name": "Face Wash",
+          "image": "703_pexels_1.jpg",
+          "imagePath": "assets/product_images/703_pexels_1.jpg"
+        },
+        {
+          "id": 704,
+          "name": "Body Lotion",
+          "image": "704_pexels_1.jpg",
+          "imagePath": "assets/product_images/704_pexels_1.jpg"
+        },
+        {
+          "id": 705,
+          "name": "Sunscreen",
+          "image": "705_pexels_1.jpg",
+          "imagePath": "assets/product_images/705_pexels_1.jpg"
+        },
+        {
+          "id": 706,
+          "name": "Lip Balm",
+          "image": "706_pexels_1.jpg",
+          "imagePath": "assets/product_images/706_pexels_1.jpg"
+        },
+        {
+          "id": 707,
+          "name": "Perfume",
+          "image": "707_pexels_1.jpg",
+          "imagePath": "assets/product_images/707_pexels_1.jpg"
+        },
+        {
+          "id": 708,
+          "name": "Hair Oil",
+          "image": "708_pexels_1.jpg",
+          "imagePath": "assets/product_images/708_pexels_1.jpg"
+        },
+        {
+          "id": 709,
+          "name": "Face Cream",
+          "image": "709_pexels_1.jpg",
+          "imagePath": "assets/product_images/709_pexels_1.jpg"
+        },
+        {
+          "id": 710,
+          "name": "Hand Sanitizer",
+          "image": "710_pexels_1.jpg",
+          "imagePath": "assets/product_images/710_pexels_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 8,
+      "items": [
+        {
+          "id": 801,
+          "name": "Car Cover",
+          "image": "801_pexels_1.jpg",
+          "imagePath": "assets/product_images/801_pexels_1.jpg"
+        },
+        {
+          "id": 802,
+          "name": "Car Vacuum Cleaner",
+          "image": "802_pexels_1.jpg",
+          "imagePath": "assets/product_images/802_pexels_1.jpg"
+        },
+        {
+          "id": 803,
+          "name": "Car Air Freshener",
+          "image": "803_pexels_1.jpg",
+          "imagePath": "assets/product_images/803_pexels_1.jpg"
+        },
+        {
+          "id": 804,
+          "name": "Car Seat Cover",
+          "image": "804_pexels_1.jpg",
+          "imagePath": "assets/product_images/804_pexels_1.jpg"
+        },
+        {
+          "id": 805,
+          "name": "Car Charger",
+          "image": "805_pexels_1.jpg",
+          "imagePath": "assets/product_images/805_pexels_1.jpg"
+        },
+        {
+          "id": 806,
+          "name": "Steering Wheel Cover",
+          "image": "806_pexels_1.jpg",
+          "imagePath": "assets/product_images/806_pexels_1.jpg"
+        },
+        {
+          "id": 807,
+          "name": "Car Floor Mats",
+          "image": "807_pexels_1.jpg",
+          "imagePath": "assets/product_images/807_pexels_1.jpg"
+        },
+        {
+          "id": 808,
+          "name": "Car Polish",
+          "image": "808_pexels_1.jpg",
+          "imagePath": "assets/product_images/808_pexels_1.jpg"
+        },
+        {
+          "id": 809,
+          "name": "Car Tyre Inflator",
+          "image": "809_pexels_1.jpg",
+          "imagePath": "assets/product_images/809_pexels_1.jpg"
+        },
+        {
+          "id": 810,
+          "name": "Car Jump Starter",
+          "image": "810_pexels_1.jpg",
+          "imagePath": "assets/product_images/810_pexels_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 9,
+      "items": [
+        {
+          "id": 901,
+          "name": "Vitamins",
+          "image": "901_pexels_1.jpg",
+          "imagePath": "assets/product_images/901_pexels_1.jpg"
+        },
+        {
+          "id": 902,
+          "name": "Protein Powder",
+          "image": "902_pexels_1.jpg",
+          "imagePath": "assets/product_images/902_pexels_1.jpg"
+        },
+        {
+          "id": 903,
+          "name": "First Aid Kit",
+          "image": "903_pexels_1.jpg",
+          "imagePath": "assets/product_images/903_pexels_1.jpg"
+        },
+        {
+          "id": 904,
+          "name": "Thermometer",
+          "image": "904_pexels_1.jpg",
+          "imagePath": "assets/product_images/904_pexels_1.jpg"
+        },
+        {
+          "id": 905,
+          "name": "Blood Pressure Monitor",
+          "image": "905_pexels_1.jpg",
+          "imagePath": "assets/product_images/905_pexels_1.jpg"
+        },
+        {
+          "id": 906,
+          "name": "Hand Sanitizer",
+          "image": "906_pexels_1.jpg",
+          "imagePath": "assets/product_images/906_pexels_1.jpg"
+        },
+        {
+          "id": 907,
+          "name": "Face Mask",
+          "image": "907_pexels_1.jpg",
+          "imagePath": "assets/product_images/907_pexels_1.jpg"
+        },
+        {
+          "id": 908,
+          "name": "Pain Relief Spray",
+          "image": "908_pexels_1.jpg",
+          "imagePath": "assets/product_images/908_pexels_1.jpg"
+        },
+        {
+          "id": 909,
+          "name": "Bandages",
+          "image": "909_pexels_1.jpg",
+          "imagePath": "assets/product_images/909_pexels_1.jpg"
+        },
+        {
+          "id": 910,
+          "name": "Glucose Meter",
+          "image": "910_pexels_1.jpg",
+          "imagePath": "assets/product_images/910_pexels_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 10,
+      "items": [
+        {
+          "id": 1001,
+          "name": "Gold Necklace",
+          "image": "1001_pexels_1.jpg",
+          "imagePath": "assets/product_images/1001_pexels_1.jpg"
+        },
+        {
+          "id": 1002,
+          "name": "Diamond Ring",
+          "image": "1002_pexels_1.jpg",
+          "imagePath": "assets/product_images/1002_pexels_1.jpg"
+        },
+        {
+          "id": 1003,
+          "name": "Silver Bracelet",
+          "image": "1003_pexels_1.jpg",
+          "imagePath": "assets/product_images/1003_pexels_1.jpg"
+        },
+        {
+          "id": 1004,
+          "name": "Pearl Earrings",
+          "image": "1004_pexels_1.jpg",
+          "imagePath": "assets/product_images/1004_pexels_1.jpg"
+        },
+        {
+          "id": 1005,
+          "name": "Anklet",
+          "image": "1005_pexels_1.jpg",
+          "imagePath": "assets/product_images/1005_pexels_1.jpg"
+        },
+        {
+          "id": 1006,
+          "name": "Brooch",
+          "image": "1006_pexels_1.jpg",
+          "imagePath": "assets/product_images/1006_pexels_1.jpg"
+        },
+        {
+          "id": 1007,
+          "name": "Cufflinks",
+          "image": "1007_pexels_1.jpg",
+          "imagePath": "assets/product_images/1007_pexels_1.jpg"
+        },
+        {
+          "id": 1008,
+          "name": "Pendant",
+          "image": "1008_pexels_1.jpg",
+          "imagePath": "assets/product_images/1008_pexels_1.jpg"
+        },
+        {
+          "id": 1009,
+          "name": "Choker",
+          "image": "1009_pexels_1.jpg",
+          "imagePath": "assets/product_images/1009_pexels_1.jpg"
+        },
+        {
+          "id": 1010,
+          "name": "Nose Pin",
+          "image": "1010_pexels_1.jpg",
+          "imagePath": "assets/product_images/1010_pexels_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 11,
+      "items": [
+        {
+          "id": 1101,
+          "name": "Running Shoes",
+          "image": "1101_pexels_1.jpg",
+          "imagePath": "assets/product_images/1101_pexels_1.jpg"
+        },
+        {
+          "id": 1102,
+          "name": "Formal Shoes",
+          "image": "1102_pexels_1.jpg",
+          "imagePath": "assets/product_images/1102_pexels_1.jpg"
+        },
+        {
+          "id": 1103,
+          "name": "Sneakers",
+          "image": "1103_pexels_1.jpg",
+          "imagePath": "assets/product_images/1103_pexels_1.jpg"
+        },
+        {
+          "id": 1104,
+          "name": "Sandals",
+          "image": "1104_pexels_1.jpg",
+          "imagePath": "assets/product_images/1104_pexels_1.jpg"
+        },
+        {
+          "id": 1105,
+          "name": "Boots",
+          "image": "1105_pexels_1.jpg",
+          "imagePath": "assets/product_images/1105_pexels_1.jpg"
+        },
+        {
+          "id": 1106,
+          "name": "Loafers",
+          "image": "1106_pexels_1.jpg",
+          "imagePath": "assets/product_images/1106_pexels_1.jpg"
+        },
+        {
+          "id": 1107,
+          "name": "Flip Flops",
+          "image": "1107_pexels_1.jpg",
+          "imagePath": "assets/product_images/1107_pexels_1.jpg"
+        },
+        {
+          "id": 1108,
+          "name": "Heels",
+          "image": "1108_pexels_1.jpg",
+          "imagePath": "assets/product_images/1108_pexels_1.jpg"
+        },
+        {
+          "id": 1109,
+          "name": "Slippers",
+          "image": "1109_pexels_1.jpg",
+          "imagePath": "assets/product_images/1109_pexels_1.jpg"
+        },
+        {
+          "id": 1110,
+          "name": "Moccasins",
+          "image": "1110_pexels_1.jpg",
+          "imagePath": "assets/product_images/1110_pexels_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 12,
+      "items": [
+        {
+          "id": 1201,
+          "name": "Rice",
+          "image": "1201_pexels_1.jpg",
+          "imagePath": "assets/product_images/1201_pexels_1.jpg"
+        },
+        {
+          "id": 1202,
+          "name": "Wheat Flour",
+          "image": "1202_pexels_1.jpg",
+          "imagePath": "assets/product_images/1202_pexels_1.jpg"
+        },
+        {
+          "id": 1203,
+          "name": "Sugar",
+          "image": "1203_pexels_1.jpg",
+          "imagePath": "assets/product_images/1203_pexels_1.jpg"
+        },
+        {
+          "id": 1204,
+          "name": "Cooking Oil",
+          "image": "1204_pexels_1.jpg",
+          "imagePath": "assets/product_images/1204_pexels_1.jpg"
+        },
+        {
+          "id": 1205,
+          "name": "Pasta",
+          "image": "1205_pexels_1.jpg",
+          "imagePath": "assets/product_images/1205_pexels_1.jpg"
+        },
+        {
+          "id": 1206,
+          "name": "Breakfast Cereal",
+          "image": "1206_pexels_1.jpg",
+          "imagePath": "assets/product_images/1206_pexels_1.jpg"
+        },
+        {
+          "id": 1207,
+          "name": "Tea",
+          "image": "1207_pexels_1.jpg",
+          "imagePath": "assets/product_images/1207_pexels_1.jpg"
+        },
+        {
+          "id": 1208,
+          "name": "Coffee",
+          "image": "1208_pexels_1.jpg",
+          "imagePath": "assets/product_images/1208_pexels_1.jpg"
+        },
+        {
+          "id": 1209,
+          "name": "Spices",
+          "image": "1209_pexels_1.jpg",
+          "imagePath": "assets/product_images/1209_pexels_1.jpg"
+        },
+        {
+          "id": 1210,
+          "name": "Biscuits",
+          "image": "1210_pexels_1.jpg",
+          "imagePath": "assets/product_images/1210_pexels_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 13,
+      "items": [
+        {
+          "id": 1301,
+          "name": "Notebook",
+          "image": "1301_pexels_1.jpg",
+          "imagePath": "assets/product_images/1301_pexels_1.jpg"
+        },
+        {
+          "id": 1302,
+          "name": "Ball Pen",
+          "image": "1302_pexels_1.jpg",
+          "imagePath": "assets/product_images/1302_pexels_1.jpg"
+        },
+        {
+          "id": 1303,
+          "name": "Stapler",
+          "image": "1303_pexels_1.jpg",
+          "imagePath": "assets/product_images/1303_pexels_1.jpg"
+        },
+        {
+          "id": 1304,
+          "name": "Paper Clips",
+          "image": "1304_pexels_1.jpg",
+          "imagePath": "assets/product_images/1304_pexels_1.jpg"
+        },
+        {
+          "id": 1305,
+          "name": "Highlighter",
+          "image": "1305_pexels_1.jpg",
+          "imagePath": "assets/product_images/1305_pexels_1.jpg"
+        },
+        {
+          "id": 1306,
+          "name": "Desk Organizer",
+          "image": "1306_pexels_1.jpg",
+          "imagePath": "assets/product_images/1306_pexels_1.jpg"
+        },
+        {
+          "id": 1307,
+          "name": "Sticky Notes",
+          "image": "1307_pexels_1.jpg",
+          "imagePath": "assets/product_images/1307_pexels_1.jpg"
+        },
+        {
+          "id": 1308,
+          "name": "File Folder",
+          "image": "1308_pexels_1.jpg",
+          "imagePath": "assets/product_images/1308_pexels_1.jpg"
+        },
+        {
+          "id": 1309,
+          "name": "Calculator",
+          "image": "1309_pexels_1.jpg",
+          "imagePath": "assets/product_images/1309_pexels_1.jpg"
+        },
+        {
+          "id": 1310,
+          "name": "Scissors",
+          "image": "1310_pexels_1.jpg",
+          "imagePath": "assets/product_images/1310_pexels_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 14,
+      "items": [
+        {
+          "id": 1401,
+          "name": "Garden Hose",
+          "image": "1401_pexels_1.jpg",
+          "imagePath": "assets/product_images/1401_pexels_1.jpg"
+        },
+        {
+          "id": 1402,
+          "name": "Lawn Mower",
+          "image": "1402_pexels_1.jpg",
+          "imagePath": "assets/product_images/1402_pexels_1.jpg"
+        },
+        {
+          "id": 1403,
+          "name": "Plant Pots",
+          "image": "1403_pexels_1.jpg",
+          "imagePath": "assets/product_images/1403_pexels_1.jpg"
+        },
+        {
+          "id": 1404,
+          "name": "Garden Shears",
+          "image": "1404_pexels_1.jpg",
+          "imagePath": "assets/product_images/1404_pexels_1.jpg"
+        },
+        {
+          "id": 1405,
+          "name": "Outdoor Chair",
+          "image": "1405_pexels_1.jpg",
+          "imagePath": "assets/product_images/1405_pexels_1.jpg"
+        },
+        {
+          "id": 1406,
+          "name": "BBQ Grill",
+          "image": "1406_pexels_1.jpg",
+          "imagePath": "assets/product_images/1406_pexels_1.jpg"
+        },
+        {
+          "id": 1407,
+          "name": "Patio Umbrella",
+          "image": "1407_pexels_1.jpg",
+          "imagePath": "assets/product_images/1407_pexels_1.jpg"
+        },
+        {
+          "id": 1408,
+          "name": "Watering Can",
+          "image": "1408_pexels_1.jpg",
+          "imagePath": "assets/product_images/1408_pexels_1.jpg"
+        },
+        {
+          "id": 1409,
+          "name": "Garden Gloves",
+          "image": "1409_pexels_1.jpg",
+          "imagePath": "assets/product_images/1409_pexels_1.jpg"
+        },
+        {
+          "id": 1410,
+          "name": "Solar Garden Light",
+          "image": "1410_pexels_1.jpg",
+          "imagePath": "assets/product_images/1410_pexels_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 15,
+      "items": [
+        {
+          "id": 1501,
+          "name": "Dog Food",
+          "image": "1501_pexels_1.jpg",
+          "imagePath": "assets/product_images/1501_pexels_1.jpg"
+        },
+        {
+          "id": 1502,
+          "name": "Cat Food",
+          "image": "1502_pexels_1.jpg",
+          "imagePath": "assets/product_images/1502_pexels_1.jpg"
+        },
+        {
+          "id": 1503,
+          "name": "Pet Bed",
+          "image": "1503_pexels_1.jpg",
+          "imagePath": "assets/product_images/1503_pexels_1.jpg"
+        },
+        {
+          "id": 1504,
+          "name": "Pet Leash",
+          "image": "1504_pexels_1.jpg",
+          "imagePath": "assets/product_images/1504_pexels_1.jpg"
+        },
+        {
+          "id": 1505,
+          "name": "Pet Shampoo",
+          "image": "1505_pexels_1.jpg",
+          "imagePath": "assets/product_images/1505_pexels_1.jpg"
+        },
+        {
+          "id": 1506,
+          "name": "Pet Carrier",
+          "image": "1506_pexels_1.jpg",
+          "imagePath": "assets/product_images/1506_pexels_1.jpg"
+        },
+        {
+          "id": 1507,
+          "name": "Pet Toy",
+          "image": "1507_pexels_1.jpg",
+          "imagePath": "assets/product_images/1507_pexels_1.jpg"
+        },
+        {
+          "id": 1508,
+          "name": "Pet Bowl",
+          "image": "1508_pexels_1.jpg",
+          "imagePath": "assets/product_images/1508_pexels_1.jpg"
+        },
+        {
+          "id": 1509,
+          "name": "Cat Litter",
+          "image": "1509_pexels_1.jpg",
+          "imagePath": "assets/product_images/1509_pexels_1.jpg"
+        },
+        {
+          "id": 1510,
+          "name": "Dog Collar",
+          "image": "1510_pexels_1.jpg",
+          "imagePath": "assets/product_images/1510_pexels_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 16,
+      "items": [
+        {
+          "id": 1601,
+          "name": "Baby Diapers",
+          "image": "1601_pexels_1.jpg",
+          "imagePath": "assets/product_images/1601_pexels_1.jpg"
+        },
+        {
+          "id": 1602,
+          "name": "Baby Wipes",
+          "image": "1602_pexels_1.jpg",
+          "imagePath": "assets/product_images/1602_pexels_1.jpg"
+        },
+        {
+          "id": 1603,
+          "name": "Baby Stroller",
+          "image": "1603_pexels_1.jpg",
+          "imagePath": "assets/product_images/1603_pexels_1.jpg"
+        },
+        {
+          "id": 1604,
+          "name": "Baby Bottle",
+          "image": "1604_pexels_1.jpg",
+          "imagePath": "assets/product_images/1604_pexels_1.jpg"
+        },
+        {
+          "id": 1605,
+          "name": "Baby Blanket",
+          "image": "1605_pexels_1.jpg",
+          "imagePath": "assets/product_images/1605_pexels_1.jpg"
+        },
+        {
+          "id": 1606,
+          "name": "Baby Crib",
+          "image": "1606_pexels_1.jpg",
+          "imagePath": "assets/product_images/1606_pexels_1.jpg"
+        },
+        {
+          "id": 1607,
+          "name": "Baby Shampoo",
+          "image": "1607_pexels_1.jpg",
+          "imagePath": "assets/product_images/1607_pexels_1.jpg"
+        },
+        {
+          "id": 1608,
+          "name": "Baby Lotion",
+          "image": "1608_pexels_1.jpg",
+          "imagePath": "assets/product_images/1608_pexels_1.jpg"
+        },
+        {
+          "id": 1609,
+          "name": "Baby Monitor",
+          "image": "1609_pexels_1.jpg",
+          "imagePath": "assets/product_images/1609_pexels_1.jpg"
+        },
+        {
+          "id": 1610,
+          "name": "Baby Carrier",
+          "image": "1610_pexels_1.jpg",
+          "imagePath": "assets/product_images/1610_pexels_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 17,
+      "items": [
+        {
+          "id": 1701,
+          "name": "Acoustic Guitar",
+          "image": "1701_pexels_1.jpg",
+          "imagePath": "assets/product_images/1701_pexels_1.jpg"
+        },
+        {
+          "id": 1702,
+          "name": "Electric Keyboard",
+          "image": "1702_pexels_1.jpg",
+          "imagePath": "assets/product_images/1702_pexels_1.jpg"
+        },
+        {
+          "id": 1703,
+          "name": "Drum Set",
+          "image": "1703_pexels_1.jpg",
+          "imagePath": "assets/product_images/1703_pexels_1.jpg"
+        },
+        {
+          "id": 1704,
+          "name": "Violin",
+          "image": "1704_pexels_1.jpg",
+          "imagePath": "assets/product_images/1704_pexels_1.jpg"
+        },
+        {
+          "id": 1705,
+          "name": "Microphone",
+          "image": "1705_pexels_1.jpg",
+          "imagePath": "assets/product_images/1705_pexels_1.jpg"
+        },
+        {
+          "id": 1706,
+          "name": "Guitar Strings",
+          "image": "1706_pexels_1.jpg",
+          "imagePath": "assets/product_images/1706_pexels_1.jpg"
+        },
+        {
+          "id": 1707,
+          "name": "Music Stand",
+          "image": "1707_pexels_1.jpg",
+          "imagePath": "assets/product_images/1707_pexels_1.jpg"
+        },
+        {
+          "id": 1708,
+          "name": "Trumpet",
+          "image": "1708_pexels_1.jpg",
+          "imagePath": "assets/product_images/1708_pexels_1.jpg"
+        },
+        {
+          "id": 1709,
+          "name": "Flute",
+          "image": "1709_pexels_1.jpg",
+          "imagePath": "assets/product_images/1709_pexels_1.jpg"
+        },
+        {
+          "id": 1710,
+          "name": "Ukulele",
+          "image": "1710_pexels_1.jpg",
+          "imagePath": "assets/product_images/1710_pexels_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 18,
+      "items": [
+        {
+          "id": 1801,
+          "name": "Console Game",
+          "image": "1801_pexels_1.jpg",
+          "imagePath": "assets/product_images/1801_pexels_1.jpg"
+        },
+        {
+          "id": 1802,
+          "name": "PC Game",
+          "image": "1802_pexels_1.jpg",
+          "imagePath": "assets/product_images/1802_pexels_1.jpg"
+        },
+        {
+          "id": 1803,
+          "name": "Game Controller",
+          "image": "1803_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1803_unsplash_1.jpg"
+        },
+        {
+          "id": 1804,
+          "name": "Gaming Headset",
+          "image": "1804_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1804_unsplash_1.jpg"
+        },
+        {
+          "id": 1805,
+          "name": "Gaming Mouse",
+          "image": "1805_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1805_unsplash_1.jpg"
+        },
+        {
+          "id": 1806,
+          "name": "Gaming Keyboard",
+          "image": "1806_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1806_unsplash_1.jpg"
+        },
+        {
+          "id": 1807,
+          "name": "VR Headset",
+          "image": "1807_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1807_unsplash_1.jpg"
+        },
+        {
+          "id": 1808,
+          "name": "Game Gift Card",
+          "image": "1808_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1808_unsplash_1.jpg"
+        },
+        {
+          "id": 1809,
+          "name": "Racing Wheel",
+          "image": "1809_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1809_unsplash_1.jpg"
+        },
+        {
+          "id": 1810,
+          "name": "Gaming Chair",
+          "image": "1810_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1810_unsplash_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 19,
+      "items": [
+        {
+          "id": 1901,
+          "name": "Sofa",
+          "image": "1901_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1901_unsplash_1.jpg"
+        },
+        {
+          "id": 1902,
+          "name": "Dining Table",
+          "image": "1902_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1902_unsplash_1.jpg"
+        },
+        {
+          "id": 1903,
+          "name": "Bed",
+          "image": "1903_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1903_unsplash_1.jpg"
+        },
+        {
+          "id": 1904,
+          "name": "Wardrobe",
+          "image": "1904_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1904_unsplash_1.jpg"
+        },
+        {
+          "id": 1905,
+          "name": "Bookshelf",
+          "image": "1905_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1905_unsplash_1.jpg"
+        },
+        {
+          "id": 1906,
+          "name": "Coffee Table",
+          "image": "1906_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1906_unsplash_1.jpg"
+        },
+        {
+          "id": 1907,
+          "name": "Office Chair",
+          "image": "1907_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1907_unsplash_1.jpg"
+        },
+        {
+          "id": 1908,
+          "name": "TV Stand",
+          "image": "1908_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1908_unsplash_1.jpg"
+        },
+        {
+          "id": 1909,
+          "name": "Recliner",
+          "image": "1909_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1909_unsplash_1.jpg"
+        },
+        {
+          "id": 1910,
+          "name": "Shoe Rack",
+          "image": "1910_unsplash_1.jpg",
+          "imagePath": "assets/product_images/1910_unsplash_1.jpg"
+        }
+      ]
+    },
+    {
+      "categoryId": 20,
+      "items": [
+        {
+          "id": 2001,
+          "name": "Cordless Drill",
+          "image": "2001_unsplash_1.jpg",
+          "imagePath": "assets/product_images/2001_unsplash_1.jpg"
+        },
+        {
+          "id": 2002,
+          "name": "Hammer",
+          "image": "2002_unsplash_1.jpg",
+          "imagePath": "assets/product_images/2002_unsplash_1.jpg"
+        },
+        {
+          "id": 2003,
+          "name": "Screwdriver Set",
+          "image": "2003_unsplash_1.jpg",
+          "imagePath": "assets/product_images/2003_unsplash_1.jpg"
+        },
+        {
+          "id": 2004,
+          "name": "Measuring Tape",
+          "image": "2004_unsplash_1.jpg",
+          "imagePath": "assets/product_images/2004_unsplash_1.jpg"
+        },
+        {
+          "id": 2005,
+          "name": "Wrench Set",
+          "image": "2005_unsplash_1.jpg",
+          "imagePath": "assets/product_images/2005_unsplash_1.jpg"
+        },
+        {
+          "id": 2006,
+          "name": "Electric Saw",
+          "image": "2006_unsplash_1.jpg",
+          "imagePath": "assets/product_images/2006_unsplash_1.jpg"
+        },
+        {
+          "id": 2007,
+          "name": "Paint Brush",
+          "image": "2007_unsplash_1.jpg",
+          "imagePath": "assets/product_images/2007_unsplash_1.jpg"
+        },
+        {
+          "id": 2008,
+          "name": "Tool Box",
+          "image": "2008_unsplash_1.jpg",
+          "imagePath": "assets/product_images/2008_unsplash_1.jpg"
+        },
+        {
+          "id": 2009,
+          "name": "Ladder",
+          "image": "2009_unsplash_1.jpg",
+          "imagePath": "assets/product_images/2009_unsplash_1.jpg"
+        },
+        {
+          "id": 2010,
+          "name": "Wall Anchor Kit",
+          "image": "2010_unsplash_1.jpg",
+          "imagePath": "assets/product_images/2010_unsplash_1.jpg"
+        }
+      ]
+    }
+  ]
+}

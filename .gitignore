@@ -40,3 +40,9 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+.env
+.py
+data-setup/
+.angular/
+.vscode/

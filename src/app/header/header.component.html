@@ -1,0 +1,25 @@
+<header class="app-header">
+  <button mat-button (click)="toggleSidenav()">
+    <mat-icon>menu</mat-icon>
+  </button>
+  <div class="search-container">
+    <div class="search-input-wrapper">
+      <input
+        class="search-input"
+        type="text"
+        placeholder="Search products..."
+        [(ngModel)]="searchTerm"
+        (ngModelChange)="onSearchChange()"
+      />
+    </div>
+  </div>
+  <div class="user-container">
+    <button class="user-button" (click)="toggleUserMenu()">
+      <span class="user-icon">👤</span>
+      <span class="user-name">{{ userName }}</span>
+    </button>
+    <div *ngIf="isUserMenuOpen" class="user-menu">
+      <a href="#" (click)="logout()">Logout</a>
+    </div>
+  </div>
+</header>
