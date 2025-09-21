@@ -1,0 +1,396 @@
+{
+  "categories": [
+    { "id": 1, "name": "Electronics" },
+    { "id": 2, "name": "Clothing" },
+    { "id": 3, "name": "Home & Kitchen" },
+    { "id": 4, "name": "Books" },
+    { "id": 5, "name": "Toys & Games" },
+    { "id": 6, "name": "Sports & Outdoors" },
+    { "id": 7, "name": "Beauty & Personal Care" },
+    { "id": 8, "name": "Automotive" },
+    { "id": 9, "name": "Health & Wellness" },
+    { "id": 10, "name": "Jewelry" },
+    { "id": 11, "name": "Shoes" },
+    { "id": 12, "name": "Grocery" },
+    { "id": 13, "name": "Office Supplies" },
+    { "id": 14, "name": "Garden & Outdoor" },
+    { "id": 15, "name": "Pet Supplies" },
+    { "id": 16, "name": "Baby Products" },
+    { "id": 17, "name": "Music & Instruments" },
+    { "id": 18, "name": "Video Games" },
+    { "id": 19, "name": "Furniture" },
+    { "id": 20, "name": "Tools & Home Improvement" }
+  ],
+  "products": [
+    {
+      "categoryId": 1,
+      "items": [
+        {
+          "id": 101,
+          "name": "Smartphone",
+          "image": "101_unsplash_1.jpg",
+          "imagePath": "assets/product_images/101_unsplash_1.jpg",
+          "product_item": [
+            {
+              "sku": "SM-101-BLK-128",
+              "name": "Smartphone Black 128GB",
+              "price": 299.99,
+              "stock": 10,
+              "variants": [
+                {
+                  "type": "color",
+                  "value": "Black",
+                  "images": ["assets/product_images/101_unsplash_1.jpg"]
+                },
+                {
+                  "type": "storage",
+                  "value": "128GB",
+                  "images": ["assets/product_images/101_unsplash_1.jpg"]
+                }
+              ],
+              "images": ["assets/product_images/101_unsplash_1.jpg"]
+            }
+          ]
+        },
+        {
+          "id": 102,
+          "name": "Laptop",
+          "image": "102_unsplash_1.jpg",
+          "imagePath": "assets/product_images/102_unsplash_1.jpg",
+          "product_item": [
+            {
+              "sku": "LT-102-SLV-512",
+              "name": "Laptop Silver 512GB SSD",
+              "price": 899.99,
+              "stock": 5,
+              "variants": [
+                {
+                  "type": "color",
+                  "value": "Silver",
+                  "images": ["assets/product_images/102_unsplash_1.jpg"]
+                },
+                {
+                  "type": "storage",
+                  "value": "512GB SSD",
+                  "images": ["assets/product_images/102_unsplash_1.jpg"]
+                }
+              ],
+              "images": ["assets/product_images/102_unsplash_1.jpg"]
+            }
+          ]
+        },
+        {
+          "id": 103,
+          "name": "Smartwatch",
+          "image": "103_unsplash_1.jpg",
+          "imagePath": "assets/product_images/103_unsplash_1.jpg",
+          "product_item": [
+            {
+              "sku": "SW-103-BLK-44",
+              "name": "Smartwatch Black 44mm",
+              "price": 199.99,
+              "stock": 15,
+              "variants": [
+                {
+                  "type": "color",
+                  "value": "Black",
+                  "images": ["assets/product_images/103_unsplash_1.jpg"]
+                },
+                {
+                  "type": "size",
+                  "value": "44mm",
+                  "images": ["assets/product_images/103_unsplash_1.jpg"]
+                }
+              ],
+              "images": ["assets/product_images/103_unsplash_1.jpg"]
+            }
+          ]
+        },
+        {
+          "id": 104,
+          "name": "Tablet",
+          "image": "104_unsplash_1.jpg",
+          "imagePath": "assets/product_images/104_unsplash_1.jpg",
+          "product_item": [
+            {
+              "sku": "TB-104-GRY-256",
+              "name": "Tablet Gray 256GB",
+              "price": 449.99,
+              "stock": 8,
+              "variants": [
+                {
+                  "type": "color",
+                  "value": "Gray",
+                  "images": ["assets/product_images/104_unsplash_1.jpg"]
+                },
+                {
+                  "type": "storage",
+                  "value": "256GB",
+                  "images": ["assets/product_images/104_unsplash_1.jpg"]
+                }
+              ],
+              "images": ["assets/product_images/104_unsplash_1.jpg"]
+            }
+          ]
+        },
+        {
+          "id": 105,
+          "name": "Wireless Earbuds",
+          "image": "105_unsplash_1.jpg",
+          "imagePath": "assets/product_images/105_unsplash_1.jpg",
+          "product_item": [
+            {
+              "sku": "WE-105-WHT",
+              "name": "Wireless Earbuds White",
+              "price": 149.99,
+              "stock": 20,
+              "variants": [
+                {
+                  "type": "color",
+                  "value": "White",
+                  "images": ["assets/product_images/105_unsplash_1.jpg"]
+                }
+              ],
+              "images": ["assets/product_images/105_unsplash_1.jpg"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": 5,
+      "items": [
+        {
+          "id": 501,
+          "name": "Board Game",
+          "image": "501_unsplash_1.jpg",
+          "imagePath": "assets/product_images/501_unsplash_1.jpg",
+          "product_item": [
+            {
+              "sku": "BG-501-STD",
+              "name": "Board Game Standard Edition",
+              "price": 29.99,
+              "stock": 15,
+              "variants": [
+                {
+                  "type": "edition",
+                  "value": "Standard Edition",
+                  "images": ["assets/product_images/501_unsplash_1.jpg"]
+                }
+              ],
+              "images": ["assets/product_images/501_unsplash_1.jpg"]
+            }
+          ]
+        },
+        {
+          "id": 502,
+          "name": "Puzzle",
+          "image": "502_unsplash_1.jpg",
+          "imagePath": "assets/product_images/502_unsplash_1.jpg",
+          "product_item": [
+            {
+              "sku": "PZ-502-1000PC",
+              "name": "Puzzle 1000 Pieces",
+              "price": 19.99,
+              "stock": 20,
+              "variants": [
+                {
+                  "type": "pieces",
+                  "value": "1000 pieces",
+                  "images": ["assets/product_images/502_unsplash_1.jpg"]
+                }
+              ],
+              "images": ["assets/product_images/502_unsplash_1.jpg"]
+            }
+          ]
+        },
+        {
+          "id": 503,
+          "name": "Action Figure",
+          "image": "503_unsplash_1.jpg",
+          "imagePath": "assets/product_images/503_unsplash_1.jpg",
+          "product_item": [
+            {
+              "sku": "AF-503-6IN",
+              "name": "Action Figure 6 inch",
+              "price": 14.99,
+              "stock": 25,
+              "variants": [
+                {
+                  "type": "size",
+                  "value": "6 inch",
+                  "images": ["assets/product_images/503_unsplash_1.jpg"]
+                }
+              ],
+              "images": ["assets/product_images/503_unsplash_1.jpg"]
+            }
+          ]
+        },
+        {
+          "id": 504,
+          "name": "Doll",
+          "image": "504_unsplash_1.jpg",
+          "imagePath": "assets/product_images/504_unsplash_1.jpg",
+          "product_item": [
+            {
+              "sku": "DL-504-CLASSIC",
+              "name": "Doll Classic Style",
+              "price": 24.99,
+              "stock": 12,
+              "variants": [
+                {
+                  "type": "style",
+                  "value": "Classic",
+                  "images": ["assets/product_images/504_unsplash_1.jpg"]
+                }
+              ],
+              "images": ["assets/product_images/504_unsplash_1.jpg"]
+            }
+          ]
+        },
+        {
+          "id": 505,
+          "name": "Building Blocks",
+          "image": "505_unsplash_1.jpg",
+          "imagePath": "assets/product_images/505_unsplash_1.jpg",
+          "product_item": [
+            {
+              "sku": "BB-505-100PC",
+              "name": "Building Blocks 100 Pieces",
+              "price": 34.99,
+              "stock": 18,
+              "variants": [
+                {
+                  "type": "pieces",
+                  "value": "100 pieces",
+                  "images": ["assets/product_images/505_unsplash_1.jpg"]
+                }
+              ],
+              "images": ["assets/product_images/505_unsplash_1.jpg"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": 6,
+      "items": [
+        {
+          "id": 601,
+          "name": "Yoga Mat",
+          "image": "601_pexels_1.jpg",
+          "imagePath": "assets/product_images/601_pexels_1.jpg",
+          "product_item": [
+            {
+              "sku": "YM-601-BLU-6MM",
+              "name": "Yoga Mat Blue 6mm",
+              "price": 29.99,
+              "stock": 20,
+              "variants": [
+                {
+                  "type": "color",
+                  "value": "Blue",
+                  "images": ["assets/product_images/601_pexels_1.jpg"]
+                },
+                {
+                  "type": "thickness",
+                  "value": "6mm",
+                  "images": ["assets/product_images/601_pexels_1.jpg"]
+                }
+              ],
+              "images": ["assets/product_images/601_pexels_1.jpg"]
+            }
+          ]
+        },
+        {
+          "id": 602,
+          "name": "Dumbbells",
+          "image": "602_pexels_1.jpg",
+          "imagePath": "assets/product_images/602_pexels_1.jpg",
+          "product_item": [
+            {
+              "sku": "DB-602-10KG",
+              "name": "Dumbbells 10KG Pair",
+              "price": 49.99,
+              "stock": 15,
+              "variants": [
+                {
+                  "type": "weight",
+                  "value": "10KG",
+                  "images": ["assets/product_images/602_pexels_1.jpg"]
+                }
+              ],
+              "images": ["assets/product_images/602_pexels_1.jpg"]
+            }
+          ]
+        },
+        {
+          "id": 603,
+          "name": "Tennis Racket",
+          "image": "603_pexels_1.jpg",
+          "imagePath": "assets/product_images/603_pexels_1.jpg",
+          "product_item": [
+            {
+              "sku": "TR-603-PRO",
+              "name": "Tennis Racket Professional",
+              "price": 159.99,
+              "stock": 10,
+              "variants": [
+                {
+                  "type": "model",
+                  "value": "Professional",
+                  "images": ["assets/product_images/603_pexels_1.jpg"]
+                }
+              ],
+              "images": ["assets/product_images/603_pexels_1.jpg"]
+            }
+          ]
+        },
+        {
+          "id": 604,
+          "name": "Football",
+          "image": "604_pexels_1.jpg",
+          "imagePath": "assets/product_images/604_pexels_1.jpg",
+          "product_item": [
+            {
+              "sku": "FB-604-OFF",
+              "name": "Football Official Size",
+              "price": 29.99,
+              "stock": 25,
+              "variants": [
+                {
+                  "type": "size",
+                  "value": "Official",
+                  "images": ["assets/product_images/604_pexels_1.jpg"]
+                }
+              ],
+              "images": ["assets/product_images/604_pexels_1.jpg"]
+            }
+          ]
+        },
+        {
+          "id": 605,
+          "name": "Basketball",
+          "image": "605_pexels_1.jpg",
+          "imagePath": "assets/product_images/605_pexels_1.jpg",
+          "product_item": [
+            {
+              "sku": "BB-605-OFF",
+              "name": "Basketball Official Size",
+              "price": 39.99,
+              "stock": 20,
+              "variants": [
+                {
+                  "type": "size",
+                  "value": "Official",
+                  "images": ["assets/product_images/605_pexels_1.jpg"]
+                }
+              ],
+              "images": ["assets/product_images/605_pexels_1.jpg"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

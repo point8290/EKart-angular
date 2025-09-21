@@ -3,6 +3,10 @@
     <app-sidebar></app-sidebar>
   </mat-sidenav>
   <mat-sidenav-content>
-    <router-outlet></router-outlet>
+    <app-header
+      (search)="onHeaderSearch($event)"
+      [hidden]="!isLoggedIn"
+    ></app-header>
+    <router-outlet (activate)="onRouteActivate($event)"></router-outlet>
   </mat-sidenav-content>
 </mat-sidenav-container>

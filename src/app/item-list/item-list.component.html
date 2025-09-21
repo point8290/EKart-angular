@@ -1,0 +1,13 @@
+<div class="item-list-container">
+  <div class="item-grid">
+    <ng-container *ngFor="let item of items">
+      <app-item-card
+        [item]="item"
+        [category]="currentCategory"
+        (addToCartClicked)="onAddToCart($event)"
+        (buyNowClicked)="onBuyNow($event)"
+      >
+      </app-item-card>
+    </ng-container>
+  </div>
+</div>

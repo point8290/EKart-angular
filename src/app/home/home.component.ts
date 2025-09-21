@@ -13,6 +13,7 @@ export class HomeComponent implements OnInit {
     { image: 'assets/banners/banner1.jpg', alt: 'Banner 1' },
     { image: 'assets/banners/banner2.jpg', alt: 'Banner 2' },
     { image: 'assets/banners/banner3.jpg', alt: 'Banner 3' },
+    { image: 'assets/banners/banner4.jpg', alt: 'Banner 4' },
   ];
   currentBanner = 0;
   bannerInterval: any;

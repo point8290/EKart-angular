@@ -1,0 +1,208 @@
+.auth-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem 5rem;
+  background-color: #f5f5f5;
+
+  .logo-container {
+    width: 50%;
+    height: 90vh;
+    background-image: url("../../assets/logos/side-image.jpg");
+    background-size: cover;
+    background-position: center;
+  }
+
+  .auth-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 90vh;
+    width: 50%;
+    border-left: 1px solid #ddd;
+    .form-container {
+      background: white;
+      padding: 4rem 2rem 2rem 2rem;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+
+      .greetings {
+        height: 10%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-end;
+        h1 {
+          text-align: center;
+          font-size: 2rem;
+          margin-bottom: 1rem;
+        }
+        .description {
+          display: block;
+          font-size: 1rem;
+          text-align: center;
+          color: #666;
+        }
+      }
+      .form-header {
+        height: 15%;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+
+        h2 {
+          text-align: center;
+          margin-bottom: 1rem;
+        }
+
+        .federated-login-btn {
+          width: 24%;
+          padding: 0.75rem 2rem;
+          box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+          background-color: white;
+          color: #000;
+          border-radius: 8px;
+          font-weight: 500;
+          cursor: pointer;
+          margin: 0.5rem 1rem;
+        }
+
+        .apple-login-btn {
+          .apple-icon {
+            background: black;
+            color: white;
+            border-radius: 50%;
+            padding: 0.2rem 0.5rem;
+            margin-right: 0.5rem;
+          }
+          &:hover {
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+          }
+        }
+        .google-login-btn {
+          .google-icon {
+            background: #f44336;
+            color: white;
+            border-radius: 50%;
+            padding: 0.2rem 0.5rem;
+            margin-right: 0.5rem;
+          }
+          &:hover {
+            transition: box-shadow 0.8s ease;
+            box-shadow: 0 0 5px rgba(163, 50, 36, 0.5);
+          }
+        }
+      }
+      .divider {
+        text-align: center;
+        margin: 1rem 0;
+        position: relative;
+        &::before,
+        &::after {
+          content: "";
+          position: absolute;
+          top: 50%;
+          width: 45%;
+          height: 1px;
+          background-color: #ccc;
+        }
+
+        &::before {
+          left: 0;
+        }
+
+        &::after {
+          right: 0;
+        }
+
+        span {
+          background-color: white;
+          padding: 0 1rem;
+          color: #888;
+        }
+        .divider-text {
+          background-color: white;
+          padding: 0 1rem;
+          font-weight: bold;
+          color: #000;
+        }
+      }
+      .form-wrapper {
+        max-width: 400px;
+        margin: 3rem auto;
+        width: 100%;
+        label {
+          display: block;
+          margin-bottom: 0.5rem;
+          font-weight: bold;
+          font-size: 1rem;
+        }
+
+        input {
+          width: 100%;
+          padding: 0.8rem;
+          font-size: 1rem;
+          margin-top: 0.25rem;
+          margin-bottom: 1rem;
+          border: 1px solid #ccc;
+          border-radius: 4px;
+        }
+        .error-msg {
+          color: red;
+          font-size: 0.875rem;
+          margin-top: -0.5rem;
+          margin-bottom: 0.5rem;
+        }
+
+        .submit-btn {
+          width: 100%;
+          padding: 0.75rem;
+          background-color: #007bff;
+          color: white;
+          border: none;
+          border-radius: 4px;
+          cursor: pointer;
+
+          &:hover {
+            background-color: #0056b3;
+          }
+        }
+
+        .link-btn {
+          background: none;
+          border: none;
+          cursor: pointer;
+          text-decoration: none;
+          margin: 1rem auto;
+          padding: 0;
+          display: block;
+          .link {
+            color: #007bff;
+            font-weight: bold;
+            cursor: pointer;
+            &:hover {
+              color: #0056b3;
+            }
+          }
+        }
+
+        .toggle-mode {
+          margin-top: 1rem;
+          text-align: center;
+
+          a {
+            color: #007bff;
+            cursor: pointer;
+
+            &:hover {
+              text-decoration: underline;
+            }
+          }
+        }
+      }
+    }
+  }
+}

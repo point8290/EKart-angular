@@ -1,0 +1,3965 @@
+[
+  {
+    "categoryId": 4,
+    "sku": "BK-401-PB-THR",
+    "description": "A gripping mystery thriller that will keep you on the edge of your seat. Follow detective Sarah Chen as she unravels a complex web of deceit and danger in this page-turner that combines psychological suspense with action-packed sequences.",
+    "specifications": [
+      {
+        "name": "Pages",
+        "value": "384"
+      },
+      {
+        "name": "Publisher",
+        "value": "Thriller House Publishing"
+      },
+      {
+        "name": "ISBN",
+        "value": "978-0-123456-78-9"
+      },
+      {
+        "name": "Publication Date",
+        "value": "2024"
+      },
+      {
+        "name": "Weight",
+        "value": "200g"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "BookLover23",
+        "rating": 5,
+        "date": "2025-09-15",
+        "comment": "Couldn't put it down! Amazing plot twists.",
+        "helpful": 18
+      },
+      {
+        "userName": "MysteryFan",
+        "rating": 4,
+        "date": "2025-09-10",
+        "comment": "Great characters and suspenseful story",
+        "helpful": 12
+      }
+    ]
+  },
+  {
+    "categoryId": 4,
+    "sku": "BK-401-HC-ROM",
+    "description": "A heartwarming contemporary romance about second chances and finding love when you least expect it. Follow Emma and Jake's journey from enemies to lovers in this beautifully crafted story.",
+    "specifications": [
+      {
+        "name": "Pages",
+        "value": "320"
+      },
+      {
+        "name": "Publisher",
+        "value": "Heart & Soul Publications"
+      },
+      {
+        "name": "ISBN",
+        "value": "978-0-987654-32-1"
+      },
+      {
+        "name": "Publication Date",
+        "value": "2024"
+      },
+      {
+        "name": "Weight",
+        "value": "450g"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "RomanceReader",
+        "rating": 5,
+        "date": "2025-09-12",
+        "comment": "Perfect blend of humor and heart!",
+        "helpful": 22
+      }
+    ]
+  },
+  {
+    "categoryId": 4,
+    "sku": "BK-401-EB-SCI",
+    "description": "Journey to distant galaxies in this epic space opera. When Earth faces extinction, humanity's last hope lies in a mysterious alien artifact discovered on Mars.",
+    "specifications": [
+      {
+        "name": "File Size",
+        "value": "2.5 MB"
+      },
+      {
+        "name": "Publisher",
+        "value": "Future Worlds Digital"
+      },
+      {
+        "name": "ISBN",
+        "value": "978-0-555666-77-8"
+      },
+      {
+        "name": "Publication Date",
+        "value": "2024"
+      },
+      {
+        "name": "DRM",
+        "value": "None"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "SciFiFan2025",
+        "rating": 4,
+        "date": "2025-09-08",
+        "comment": "Great world-building and characters",
+        "helpful": 15
+      }
+    ]
+  },
+  {
+    "categoryId": 4,
+    "sku": "BK-402-PB-MTH",
+    "description": "Comprehensive high school mathematics textbook covering algebra, geometry, and basic calculus. Features step-by-step examples and practice problems with detailed solutions.",
+    "specifications": [
+      {
+        "name": "Pages",
+        "value": "680"
+      },
+      {
+        "name": "Publisher",
+        "value": "Academic Press"
+      },
+      {
+        "name": "Edition",
+        "value": "12th Edition"
+      },
+      {
+        "name": "ISBN",
+        "value": "978-0-123789-45-6"
+      },
+      {
+        "name": "Includes",
+        "value": "Answer Key & Online Resources"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "MathTeacher",
+        "rating": 5,
+        "date": "2025-09-14",
+        "comment": "Excellent resource for students",
+        "helpful": 28
+      }
+    ]
+  },
+  {
+    "categoryId": 4,
+    "sku": "BK-402-HC-SCI",
+    "description": "Advanced college-level science textbook covering physics, chemistry, and biology. Includes laboratory exercises and real-world applications with cutting-edge research examples.",
+    "specifications": [
+      {
+        "name": "Pages",
+        "value": "950"
+      },
+      {
+        "name": "Publisher",
+        "value": "University Science Press"
+      },
+      {
+        "name": "Edition",
+        "value": "8th Edition"
+      },
+      {
+        "name": "ISBN",
+        "value": "978-0-456123-78-9"
+      },
+      {
+        "name": "Weight",
+        "value": "2.2kg"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "ScienceStudent",
+        "rating": 4,
+        "date": "2025-09-11",
+        "comment": "Comprehensive but challenging content",
+        "helpful": 19
+      }
+    ]
+  },
+  {
+    "categoryId": 4,
+    "sku": "BK-402-EB-ENG",
+    "description": "Comprehensive digital anthology of English literature from medieval times to contemporary works. Interactive features include audio readings, video analyses, and contextual background information.",
+    "specifications": [
+      {
+        "name": "Content",
+        "value": "500+ Literary Works"
+      },
+      {
+        "name": "Publisher",
+        "value": "Literary Digital Press"
+      },
+      {
+        "name": "File Size",
+        "value": "1.2 GB"
+      },
+      {
+        "name": "Platform",
+        "value": "Windows, Mac, iOS, Android"
+      },
+      {
+        "name": "Features",
+        "value": "Audio, Video, Analysis Tools"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "LitStudent",
+        "rating": 5,
+        "date": "2025-09-09",
+        "comment": "Interactive features are amazing!",
+        "helpful": 25
+      }
+    ]
+  },
+  {
+    "categoryId": 4,
+    "sku": "BK-403-PB-PSY",
+    "description": "Transform your life with practical strategies for personal growth, goal setting, and building positive habits. Written by renowned life coach Dr. Maria Rodriguez with real-world case studies.",
+    "specifications": [
+      {
+        "name": "Pages",
+        "value": "280"
+      },
+      {
+        "name": "Author",
+        "value": "Dr. Maria Rodriguez"
+      },
+      {
+        "name": "Publisher",
+        "value": "Growth Mindset Publications"
+      },
+      {
+        "name": "ISBN",
+        "value": "978-0-789456-12-3"
+      },
+      {
+        "name": "Bonus Content",
+        "value": "30-Day Challenge Guide"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "MotivatedReader",
+        "rating": 5,
+        "date": "2025-09-13",
+        "comment": "Life-changing advice and practical tips",
+        "helpful": 32
+      }
+    ]
+  },
+  {
+    "categoryId": 4,
+    "sku": "BK-403-AB-FIN",
+    "description": "Master your finances with expert strategies for budgeting, investing, and building wealth. Narrated by the author, financial advisor Robert Chen, with real success stories and actionable advice.",
+    "specifications": [
+      {
+        "name": "Duration",
+        "value": "8 Hours 24 Minutes"
+      },
+      {
+        "name": "Author/Narrator",
+        "value": "Robert Chen"
+      },
+      {
+        "name": "Publisher",
+        "value": "Financial Freedom Audio"
+      },
+      {
+        "name": "Quality",
+        "value": "High-quality MP3 320kbps"
+      },
+      {
+        "name": "Bonus",
+        "value": "PDF workbook included"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "InvestorJoe",
+        "rating": 5,
+        "date": "2025-09-16",
+        "comment": "Clear explanations of complex topics",
+        "helpful": 27
+      }
+    ]
+  },
+  {
+    "categoryId": 4,
+    "sku": "BK-403-HC-MDT",
+    "description": "Discover inner peace and reduce stress through proven meditation techniques. Includes guided meditation CD with 10 different sessions and beautiful photography from Zen gardens worldwide.",
+    "specifications": [
+      {
+        "name": "Pages",
+        "value": "240"
+      },
+      {
+        "name": "Author",
+        "value": "Zen Master Takeshi"
+      },
+      {
+        "name": "Publisher",
+        "value": "Mindful Living Press"
+      },
+      {
+        "name": "CD Duration",
+        "value": "60 minutes"
+      },
+      {
+        "name": "Photography",
+        "value": "Full-color Zen gardens"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "PeacefulSoul",
+        "rating": 5,
+        "date": "2025-09-07",
+        "comment": "Beautiful book with practical guidance",
+        "helpful": 24
+      }
+    ]
+  },
+  {
+    "categoryId": 3,
+    "sku": "CM-301-BLK-BSC",
+    "description": "Start your morning right with this reliable drip coffee maker. Features programmable timer, auto shut-off, and easy-to-use controls for perfect coffee every time.",
+    "specifications": [
+      {
+        "name": "Power",
+        "value": "900W"
+      },
+      {
+        "name": "Material",
+        "value": "BPA-free plastic"
+      },
+      {
+        "name": "Filter Type",
+        "value": "Permanent mesh filter"
+      },
+      {
+        "name": "Warranty",
+        "value": "2 years"
+      },
+      {
+        "name": "Dimensions",
+        "value": "12 x 8 x 14 inches"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "CoffeeAddict",
+        "rating": 4,
+        "date": "2025-09-15",
+        "comment": "Good value for money, makes decent coffee",
+        "helpful": 16
+      }
+    ]
+  },
+  {
+    "categoryId": 3,
+    "sku": "CM-301-SLV-PRO",
+    "description": "Professional-grade espresso machine with 15-bar pressure pump and steam wand for perfect milk frothing. Create caf\u00c3\u00a9-quality beverages at home with commercial-grade components.",
+    "specifications": [
+      {
+        "name": "Power",
+        "value": "1350W"
+      },
+      {
+        "name": "Water Tank",
+        "value": "1.2L removable"
+      },
+      {
+        "name": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "name": "Cup Height",
+        "value": "Adjustable up to 4.5 inches"
+      },
+      {
+        "name": "Warm-up Time",
+        "value": "45 seconds"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "EspressoLover",
+        "rating": 5,
+        "date": "2025-09-12",
+        "comment": "Amazing espresso quality, worth the investment",
+        "helpful": 23
+      }
+    ]
+  },
+  {
+    "categoryId": 3,
+    "sku": "CM-301-RED-PRM",
+    "description": "Ultimate coffee experience with built-in burr grinder and color touch display. Automatically grinds beans and brews perfect coffee with 12 customizable strength and temperature settings.",
+    "specifications": [
+      {
+        "name": "Grinder Type",
+        "value": "Conical Burr"
+      },
+      {
+        "name": "Bean Hopper Capacity",
+        "value": "250g"
+      },
+      {
+        "name": "Water Tank Capacity",
+        "value": "1.8L"
+      },
+      {
+        "name": "Display",
+        "value": "5-inch Color Touch Screen"
+      },
+      {
+        "name": "Noise Level",
+        "value": "Low noise operation"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "CoffeePro",
+        "rating": 5,
+        "date": "2025-09-10",
+        "comment": "Best coffee maker I've ever owned!",
+        "helpful": 31
+      }
+    ]
+  },
+  {
+    "categoryId": 3,
+    "sku": "CS-302-BSC-8PC",
+    "description": "Essential cookware set perfect for new kitchens. Includes 8-inch and 10-inch frying pans, 1.5-quart and 3-quart saucepans with lids, and 6-quart stockpot with lid. Non-stick coating ensures easy cooking and cleanup.",
+    "specifications": [
+      {
+        "name": "Set Includes",
+        "value": "2 Frypans, 2 Saucepans, 1 Stockpot, 3 Lids"
+      },
+      {
+        "name": "Base Material",
+        "value": "Aluminum with non-stick coating"
+      },
+      {
+        "name": "Handle",
+        "value": "Stay-cool silicone grip"
+      },
+      {
+        "name": "Oven Safe",
+        "value": "Up to 350\u00c2\u00b0F"
+      },
+      {
+        "name": "Dishwasher Safe",
+        "value": "Yes"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "HomeCook",
+        "rating": 4,
+        "date": "2025-09-14",
+        "comment": "Good starter set, non-stick works well",
+        "helpful": 18
+      }
+    ]
+  },
+  {
+    "categoryId": 3,
+    "sku": "CS-302-PRO-12PC",
+    "description": "Professional-grade stainless steel cookware set with tri-ply construction for superior heat distribution. Includes essential pans and pots for complete cooking versatility, oven safe up to 500\u00c2\u00b0F.",
+    "specifications": [
+      {
+        "name": "Construction",
+        "value": "Tri-ply: Steel-Aluminum-Steel"
+      },
+      {
+        "name": "Set Includes",
+        "value": "3 Frypans, 4 Saucepans, 1 Stockpot, 4 Lids"
+      },
+      {
+        "name": "Handle",
+        "value": "Riveted stainless steel"
+      },
+      {
+        "name": "Induction Compatible",
+        "value": "Yes"
+      },
+      {
+        "name": "Warranty",
+        "value": "Lifetime limited warranty"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "ChefMike",
+        "rating": 5,
+        "date": "2025-09-11",
+        "comment": "Professional quality, even heating",
+        "helpful": 26
+      }
+    ]
+  },
+  {
+    "categoryId": 3,
+    "sku": "CS-302-PRM-16PC",
+    "description": "Ultimate cookware collection with copper core technology for unparalleled heat conduction. Restaurant-quality construction with stainless steel interior, perfect for serious home chefs who demand the best.",
+    "specifications": [
+      {
+        "name": "Core Technology",
+        "value": "Copper core with stainless steel layers"
+      },
+      {
+        "name": "Set Includes",
+        "value": "Complete 16-piece professional set"
+      },
+      {
+        "name": "Heat Response",
+        "value": "Instant and precise"
+      },
+      {
+        "name": "Professional Grade",
+        "value": "Commercial kitchen quality"
+      },
+      {
+        "name": "Maintenance",
+        "value": "Copper base requires occasional polishing"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "GourmetChef",
+        "rating": 5,
+        "date": "2025-09-08",
+        "comment": "Outstanding quality, worth every penny",
+        "helpful": 29
+      }
+    ]
+  },
+  {
+    "categoryId": 3,
+    "sku": "BL-303-BSC-350",
+    "description": "Compact and efficient blender perfect for daily smoothies and basic blending tasks. Features easy-to-clean design with BPA-free plastic pitcher and dishwasher-safe parts.",
+    "specifications": [
+      {
+        "name": "Motor Type",
+        "value": "Single-speed 350W"
+      },
+      {
+        "name": "Pitcher Material",
+        "value": "BPA-free Tritan plastic"
+      },
+      {
+        "name": "Blade Material",
+        "value": "Stainless steel 4-blade system"
+      },
+      {
+        "name": "Safety Features",
+        "value": "Lid lock system"
+      },
+      {
+        "name": "Cord Length",
+        "value": "3 feet"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "SmoothieQueen",
+        "rating": 4,
+        "date": "2025-09-13",
+        "comment": "Perfect for daily smoothies, easy to clean",
+        "helpful": 14
+      }
+    ]
+  },
+  {
+    "categoryId": 3,
+    "sku": "BL-303-PRO-600",
+    "description": "Powerful professional blender with variable speed control and pulse function. Crushes ice effortlessly and handles everything from smoothies to hot soups with advanced blade design.",
+    "specifications": [
+      {
+        "name": "Motor Type",
+        "value": "Variable speed 600W peak power"
+      },
+      {
+        "name": "Pitcher Design",
+        "value": "Vortex-creating square shape"
+      },
+      {
+        "name": "Special Features",
+        "value": "Self-cleaning cycle"
+      },
+      {
+        "name": "Ice Crushing",
+        "value": "Whole cube ice capability"
+      },
+      {
+        "name": "Hot Blending",
+        "value": "Can blend hot ingredients up to 180\u00c2\u00b0F"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "HealthyEater",
+        "rating": 5,
+        "date": "2025-09-09",
+        "comment": "Powerful motor handles everything perfectly",
+        "helpful": 21
+      }
+    ]
+  },
+  {
+    "categoryId": 3,
+    "sku": "BL-303-PRM-1000",
+    "description": "High-performance blender with smart programs and sound enclosure for quiet operation. Features aircraft-grade steel blades and variable speed control for professional results at home.",
+    "specifications": [
+      {
+        "name": "Motor Power",
+        "value": "1000W peak, 2+ HP"
+      },
+      {
+        "name": "Smart Programs",
+        "value": "Smoothie, Soup, Ice Cream, Puree, Pulse, Clean"
+      },
+      {
+        "name": "Sound Level",
+        "value": "Significantly reduced with sound enclosure"
+      },
+      {
+        "name": "Blade Design",
+        "value": "Laser-cut aircraft-grade steel"
+      },
+      {
+        "name": "Speed Range",
+        "value": "Variable from 1,500 to 22,000 RPM"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "BlenderPro",
+        "rating": 5,
+        "date": "2025-09-06",
+        "comment": "Commercial quality at home, love the quiet operation",
+        "helpful": 35
+      }
+    ]
+  },
+  {
+    "categoryId": 2,
+    "sku": "TS-201-BLK-S",
+    "description": "Premium 100% cotton t-shirt with comfortable regular fit. Soft, breathable fabric perfect for everyday wear. Pre-shrunk for lasting fit and reinforced seaming for durability.",
+    "specifications": [
+      {
+        "name": "Fit Type",
+        "value": "Regular fit"
+      },
+      {
+        "name": "Neckline",
+        "value": "Crew neck"
+      },
+      {
+        "name": "Sleeve Length",
+        "value": "Short sleeve"
+      },
+      {
+        "name": "Care Instructions",
+        "value": "Machine wash cold, tumble dry low"
+      },
+      {
+        "name": "Country of Origin",
+        "value": "Made in USA"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "ComfortSeeker",
+        "rating": 5,
+        "date": "2025-09-14",
+        "comment": "Super soft and fits perfectly!",
+        "helpful": 19
+      }
+    ]
+  },
+  {
+    "categoryId": 2,
+    "sku": "TS-201-WHT-M",
+    "description": "Eco-friendly organic cotton t-shirt with superior softness and breathability. GOTS certified organic cotton ensures sustainable and ethical manufacturing process.",
+    "specifications": [
+      {
+        "name": "Certification",
+        "value": "GOTS (Global Organic Textile Standard)"
+      },
+      {
+        "name": "Sustainability",
+        "value": "100% organic cotton, eco-friendly dyes"
+      },
+      {
+        "name": "Fit Type",
+        "value": "Regular fit with slightly relaxed cut"
+      },
+      {
+        "name": "Special Features",
+        "value": "Hypoallergenic, chemical-free"
+      },
+      {
+        "name": "Care Instructions",
+        "value": "Cold wash recommended to maintain organic properties"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "EcoFriendly",
+        "rating": 5,
+        "date": "2025-09-12",
+        "comment": "Love supporting sustainable fashion!",
+        "helpful": 22
+      }
+    ]
+  },
+  {
+    "categoryId": 2,
+    "sku": "TS-201-NVY-L",
+    "description": "High-performance athletic t-shirt with advanced moisture-wicking technology. Designed for active lifestyles with quick-dry fabric, odor-resistant treatment, and athletic fit.",
+    "specifications": [
+      {
+        "name": "Technology",
+        "value": "Moisture-wicking polyester blend"
+      },
+      {
+        "name": "Performance Features",
+        "value": "Quick-dry, odor-resistant, UV protection"
+      },
+      {
+        "name": "Fit Type",
+        "value": "Athletic fit - closer to body"
+      },
+      {
+        "name": "Seam Construction",
+        "value": "Flat-lock seams to prevent chafing"
+      },
+      {
+        "name": "Activity Level",
+        "value": "High-intensity sports and workouts"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "Runner123",
+        "rating": 4,
+        "date": "2025-09-10",
+        "comment": "Great for workouts, stays dry",
+        "helpful": 16
+      }
+    ]
+  },
+  {
+    "categoryId": 2,
+    "sku": "JN-202-BLU-30",
+    "description": "Classic slim fit jeans crafted from premium denim with 2% elastane for comfort and mobility. Timeless blue wash with vintage-inspired styling that pairs with everything.",
+    "specifications": [
+      {
+        "name": "Denim Weight",
+        "value": "12 oz premium denim"
+      },
+      {
+        "name": "Leg Opening",
+        "value": "14 inches"
+      },
+      {
+        "name": "Inseam Options",
+        "value": "30, 32, 34 inches available"
+      },
+      {
+        "name": "Closure",
+        "value": "Button fly with branded buttons"
+      },
+      {
+        "name": "Pocket Configuration",
+        "value": "5-pocket traditional styling"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "DenimLover",
+        "rating": 5,
+        "date": "2025-09-11",
+        "comment": "Perfect fit and great quality denim",
+        "helpful": 24
+      }
+    ]
+  },
+  {
+    "categoryId": 2,
+    "sku": "JN-202-BLK-32",
+    "description": "Comfortable relaxed fit jeans in versatile black wash. Roomier cut through thigh and leg with classic straight leg silhouette. Perfect for casual everyday wear.",
+    "specifications": [
+      {
+        "name": "Denim Weight",
+        "value": "13.5 oz heavyweight denim"
+      },
+      {
+        "name": "Leg Style",
+        "value": "Straight leg with relaxed fit"
+      },
+      {
+        "name": "Closure",
+        "value": "Heavy-duty zipper fly"
+      },
+      {
+        "name": "Durability Features",
+        "value": "Reinforced stress points, bar tacks"
+      },
+      {
+        "name": "Wash Type",
+        "value": "Enzyme-washed for softness"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "ComfortFirst",
+        "rating": 4,
+        "date": "2025-09-09",
+        "comment": "Very comfortable, good for everyday wear",
+        "helpful": 18
+      }
+    ]
+  },
+  {
+    "categoryId": 2,
+    "sku": "JN-202-GRY-34",
+    "description": "Modern skinny fit jeans in contemporary grey wash. High-stretch fabric blend provides comfort while maintaining sleek silhouette. Perfect for trendy, urban styling.",
+    "specifications": [
+      {
+        "name": "Stretch Level",
+        "value": "High stretch with recovery"
+      },
+      {
+        "name": "Leg Style",
+        "value": "Skinny fit with tapered leg"
+      },
+      {
+        "name": "Wash Technique",
+        "value": "Stone-washed grey with subtle fading"
+      },
+      {
+        "name": "Fit Details",
+        "value": "Low-rise, narrow leg opening"
+      },
+      {
+        "name": "Flexibility",
+        "value": "8% elastane for maximum stretch"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "TrendSetter",
+        "rating": 4,
+        "date": "2025-09-07",
+        "comment": "Great fit, love the color",
+        "helpful": 15
+      }
+    ]
+  },
+  {
+    "categoryId": 2,
+    "sku": "DR-203-BLK-S",
+    "description": "Effortlessly chic summer dress in lightweight viscose fabric. Features flattering A-line silhouette with short sleeves and knee-length cut. Versatile styling for day or evening occasions.",
+    "specifications": [
+      {
+        "name": "Silhouette",
+        "value": "A-line with fitted bodice"
+      },
+      {
+        "name": "Sleeve Style",
+        "value": "Short sleeves with subtle flutter detail"
+      },
+      {
+        "name": "Closure",
+        "value": "Hidden side zipper"
+      },
+      {
+        "name": "Lining",
+        "value": "Partially lined bodice"
+      },
+      {
+        "name": "Occasion",
+        "value": "Casual, day-to-evening versatility"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "SummerFashion",
+        "rating": 5,
+        "date": "2025-09-13",
+        "comment": "Perfect summer dress, so comfortable!",
+        "helpful": 21
+      }
+    ]
+  },
+  {
+    "categoryId": 2,
+    "sku": "DR-203-RED-M",
+    "description": "Elegant full-length evening dress in stunning red with sophisticated draping. Features figure-flattering empire waist and flowing skirt perfect for formal occasions and special events.",
+    "specifications": [
+      {
+        "name": "Dress Style",
+        "value": "Empire waist with flowing skirt"
+      },
+      {
+        "name": "Fabric Construction",
+        "value": "Polyester with satin finish"
+      },
+      {
+        "name": "Special Details",
+        "value": "Sophisticated draping, side slit"
+      },
+      {
+        "name": "Undergarments",
+        "value": "Built-in bra support, full lining"
+      },
+      {
+        "name": "Occasion Suitability",
+        "value": "Formal events, galas, weddings"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "ElegantStyle",
+        "rating": 5,
+        "date": "2025-09-08",
+        "comment": "Absolutely gorgeous for formal events",
+        "helpful": 27
+      }
+    ]
+  },
+  {
+    "categoryId": 2,
+    "sku": "DR-203-NVY-L",
+    "description": "Professional business dress in classic navy with tailored fit. Features wrinkle-resistant fabric blend, included belt for waist definition, and midi length appropriate for office environments.",
+    "specifications": [
+      {
+        "name": "Professional Features",
+        "value": "Wrinkle-resistant, office-appropriate length"
+      },
+      {
+        "name": "Fit Details",
+        "value": "Tailored fit with belt for waist definition"
+      },
+      {
+        "name": "Fabric Care",
+        "value": "Easy-care, minimal ironing required"
+      },
+      {
+        "name": "Versatility",
+        "value": "Suitable for presentations, meetings, business events"
+      },
+      {
+        "name": "Accessories Included",
+        "value": "Matching belt included"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "WorkingPro",
+        "rating": 4,
+        "date": "2025-09-06",
+        "comment": "Perfect for work, professional look",
+        "helpful": 19
+      }
+    ]
+  },
+  {
+    "categoryId": 1,
+    "sku": "SM-101-BLK-128",
+    "description": "Experience cutting-edge technology with this powerful smartphone featuring stunning OLED display, advanced triple camera system, and lightning-fast performance for all your daily needs.",
+    "specifications": [
+      {
+        "name": "Display Technology",
+        "value": "6.1-inch Super OLED with HDR10+"
+      },
+      {
+        "name": "Camera System",
+        "value": "Triple 50MP main + 12MP ultra-wide + 5MP macro"
+      },
+      {
+        "name": "Battery Life",
+        "value": "4000mAh with 25W fast charging"
+      },
+      {
+        "name": "Operating System",
+        "value": "Android 14 with 3 years updates"
+      },
+      {
+        "name": "Security",
+        "value": "In-display fingerprint, Face unlock"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "TechReviewer",
+        "rating": 4,
+        "date": "2025-09-15",
+        "comment": "Great value smartphone with solid performance",
+        "helpful": 23
+      }
+    ]
+  },
+  {
+    "categoryId": 1,
+    "sku": "SM-101-BLU-256",
+    "description": "Premium smartphone with enhanced storage and performance. Beautiful blue finish with advanced AI photography features, gaming optimization, and professional video recording capabilities.",
+    "specifications": [
+      {
+        "name": "AI Features",
+        "value": "Enhanced AI photography and video stabilization"
+      },
+      {
+        "name": "Gaming Performance",
+        "value": "120Hz display with gaming mode optimization"
+      },
+      {
+        "name": "Video Recording",
+        "value": "4K at 60fps with professional color grading"
+      },
+      {
+        "name": "Build Quality",
+        "value": "Aluminum frame with Gorilla Glass protection"
+      },
+      {
+        "name": "Connectivity",
+        "value": "5G, Wi-Fi 6E, Bluetooth 5.3"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "MobileEnthusiast",
+        "rating": 5,
+        "date": "2025-09-12",
+        "comment": "Excellent camera quality and smooth performance",
+        "helpful": 31
+      }
+    ]
+  },
+  {
+    "categoryId": 1,
+    "sku": "SM-101-RED-512",
+    "description": "Top-tier smartphone with maximum storage and flagship performance. Eye-catching red design with professional-grade camera system, wireless charging, and premium build quality.",
+    "specifications": [
+      {
+        "name": "Pro Camera Features",
+        "value": "Night mode, Portrait lighting, 8K video"
+      },
+      {
+        "name": "Charging Technology",
+        "value": "30W wireless, 45W wired fast charging"
+      },
+      {
+        "name": "Premium Materials",
+        "value": "Ceramic back with titanium frame"
+      },
+      {
+        "name": "Water Resistance",
+        "value": "IP68 rating for water and dust protection"
+      },
+      {
+        "name": "Audio",
+        "value": "Stereo speakers with Dolby Atmos"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "PowerUser",
+        "rating": 5,
+        "date": "2025-09-10",
+        "comment": "Amazing performance, love the red color!",
+        "helpful": 28
+      }
+    ]
+  },
+  {
+    "categoryId": 5,
+    "sku": "BG-501-STD",
+    "description": "Engaging strategy board game for 2-4 players featuring resource management and tactical gameplay. Perfect for family game nights with easy-to-learn rules and deep strategic elements.",
+    "specifications": [
+      {
+        "name": "Players",
+        "value": "2-4 players"
+      },
+      {
+        "name": "Age Range",
+        "value": "12+ years"
+      },
+      {
+        "name": "Play Time",
+        "value": "60-90 minutes"
+      },
+      {
+        "name": "Game Type",
+        "value": "Strategy/Resource Management"
+      },
+      {
+        "name": "Components",
+        "value": "Board, cards, tokens, rulebook"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "BoardGameFan",
+        "rating": 4,
+        "date": "2025-09-14",
+        "comment": "Great strategy game, family loves it!",
+        "helpful": 18
+      }
+    ]
+  },
+  {
+    "categoryId": 5,
+    "sku": "BG-501-DLX",
+    "description": "Deluxe edition with premium metal pieces and enhanced artwork. Includes exclusive expansion content and upgraded components for the ultimate gaming experience.",
+    "specifications": [
+      {
+        "name": "Premium Components",
+        "value": "Metal pieces, thick cardboard"
+      },
+      {
+        "name": "Exclusive Content",
+        "value": "Bonus scenarios and characters"
+      },
+      {
+        "name": "Artwork",
+        "value": "Enhanced illustrations and design"
+      },
+      {
+        "name": "Storage",
+        "value": "Organized insert for components"
+      },
+      {
+        "name": "Collectible Value",
+        "value": "Limited production run"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "Collector",
+        "rating": 5,
+        "date": "2025-09-11",
+        "comment": "Beautiful components, worth the upgrade!",
+        "helpful": 25
+      }
+    ]
+  },
+  {
+    "categoryId": 5,
+    "sku": "BG-501-COL",
+    "description": "Ultra-premium collector's edition with hand-crafted components and numbered certificate. Features leather-bound rulebook and wooden storage box.",
+    "specifications": [
+      {
+        "name": "Collectible Features",
+        "value": "Numbered certificate, limited to 1000 copies"
+      },
+      {
+        "name": "Premium Materials",
+        "value": "Wood, leather, brass fittings"
+      },
+      {
+        "name": "Exclusive Additions",
+        "value": "Signed artwork, bonus campaigns"
+      },
+      {
+        "name": "Packaging",
+        "value": "Wooden storage box with brass clasps"
+      },
+      {
+        "name": "Documentation",
+        "value": "Leather-bound rulebook and lore guide"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "Enthusiast",
+        "rating": 5,
+        "date": "2025-09-08",
+        "comment": "Museum-quality presentation, absolutely stunning!",
+        "helpful": 32
+      }
+    ]
+  },
+  {
+    "categoryId": 5,
+    "sku": "PZ-502-500PC-BSC",
+    "description": "Relaxing 500-piece jigsaw puzzle featuring beautiful landscape photography. Perfect difficulty level for beginners and casual puzzlers with high-quality pieces.",
+    "specifications": [
+      {
+        "name": "Piece Count",
+        "value": "500 precision-cut pieces"
+      },
+      {
+        "name": "Finished Size",
+        "value": "20 x 16 inches"
+      },
+      {
+        "name": "Image Quality",
+        "value": "High-resolution photography print"
+      },
+      {
+        "name": "Piece Thickness",
+        "value": "2.0mm sturdy cardboard"
+      },
+      {
+        "name": "Age Recommendation",
+        "value": "10+ years"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "PuzzleLover",
+        "rating": 4,
+        "date": "2025-09-13",
+        "comment": "Beautiful image, pieces fit perfectly",
+        "helpful": 16
+      }
+    ]
+  },
+  {
+    "categoryId": 6,
+    "sku": "YM-601-BLU-4MM-BSC",
+    "description": "Essential yoga mat for beginners and regular practitioners. Non-slip surface provides excellent grip and stability during poses, with comfortable cushioning for floor exercises.",
+    "specifications": [
+      {
+        "name": "Dimensions",
+        "value": "68 x 24 inches (173 x 61 cm)"
+      },
+      {
+        "name": "Surface Texture",
+        "value": "Non-slip textured surface"
+      },
+      {
+        "name": "Density",
+        "value": "Medium density for comfort and stability"
+      },
+      {
+        "name": "Care Instructions",
+        "value": "Wipe clean with damp cloth"
+      },
+      {
+        "name": "Portability",
+        "value": "Lightweight at 2.5 lbs"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "YogaNewbie",
+        "rating": 4,
+        "date": "2025-09-15",
+        "comment": "Great starter mat, good grip and comfort",
+        "helpful": 14
+      }
+    ]
+  },
+  {
+    "categoryId": 6,
+    "sku": "YM-601-PRP-6MM-PRO",
+    "description": "Professional-grade yoga mat with superior cushioning and eco-friendly TPE construction. Excellent for advanced practitioners and those needing extra joint support.",
+    "specifications": [
+      {
+        "name": "Eco-Friendly",
+        "value": "100% recyclable TPE material"
+      },
+      {
+        "name": "Joint Protection",
+        "value": "Extra cushioning for knees and wrists"
+      },
+      {
+        "name": "Grip Technology",
+        "value": "Advanced non-slip surface in wet conditions"
+      },
+      {
+        "name": "Durability",
+        "value": "Tear-resistant with reinforced edges"
+      },
+      {
+        "name": "Alignment",
+        "value": "Subtle alignment marks for proper positioning"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "YogaInstructor",
+        "rating": 5,
+        "date": "2025-09-12",
+        "comment": "Perfect for my classes, students love the grip",
+        "helpful": 28
+      }
+    ]
+  },
+  {
+    "categoryId": 6,
+    "sku": "DB-602-5KG-VNL",
+    "description": "Entry-level dumbbells perfect for home fitness routines. Vinyl coating protects floors and reduces noise while providing comfortable grip for strength training exercises.",
+    "specifications": [
+      {
+        "name": "Weight Distribution",
+        "value": "Balanced weight distribution"
+      },
+      {
+        "name": "Floor Protection",
+        "value": "Vinyl coating prevents scratches"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "Quiet operation for apartment use"
+      },
+      {
+        "name": "Grip Design",
+        "value": "Contoured handle for secure hold"
+      },
+      {
+        "name": "Versatility",
+        "value": "Suitable for full-body workouts"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "FitnessStarter",
+        "rating": 4,
+        "date": "2025-09-10",
+        "comment": "Perfect weight for beginning strength training",
+        "helpful": 19
+      }
+    ]
+  },
+  {
+    "categoryId": 7,
+    "sku": "SC-701-BSC-DRY",
+    "description": "Complete skincare routine designed for dry skin types. Includes gentle cleanser, hydrating toner, and nourishing moisturizer with natural ingredients to restore skin's moisture balance.",
+    "specifications": [
+      {
+        "name": "Set Contents",
+        "value": "Cleanser 150ml, Toner 120ml, Moisturizer 50ml"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Hyaluronic acid, ceramides, natural oils"
+      },
+      {
+        "name": "Skin Benefits",
+        "value": "Deep hydration, barrier repair, softening"
+      },
+      {
+        "name": "Usage Duration",
+        "value": "2-3 months with regular use"
+      },
+      {
+        "name": "Dermatologist Tested",
+        "value": "Yes, suitable for sensitive skin"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "DrySkinSufferer",
+        "rating": 5,
+        "date": "2025-09-14",
+        "comment": "Finally found products that work for my dry skin!",
+        "helpful": 26
+      }
+    ]
+  },
+  {
+    "categoryId": 7,
+    "sku": "HC-702-BSC-DRY",
+    "description": "Nourishing hair care duo formulated for dry, damaged hair. Shampoo gently cleanses while conditioner provides deep moisture and repair for healthier-looking hair.",
+    "specifications": [
+      {
+        "name": "Set Contents",
+        "value": "Shampoo 250ml, Conditioner 250ml"
+      },
+      {
+        "name": "Key Benefits",
+        "value": "Moisture restoration, frizz control, shine enhancement"
+      },
+      {
+        "name": "Suitable For",
+        "value": "Dry, damaged, chemically-treated hair"
+      },
+      {
+        "name": "Formula",
+        "value": "Sulfate-free, paraben-free"
+      },
+      {
+        "name": "Usage",
+        "value": "Daily use safe for all hair types"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "HairCareExpert",
+        "rating": 4,
+        "date": "2025-09-12",
+        "comment": "Great for dry hair, noticeable improvement in texture",
+        "helpful": 21
+      }
+    ]
+  },
+  {
+    "categoryId": 7,
+    "sku": "MU-703-BSC-NAT",
+    "description": "Essential makeup collection for natural, everyday looks. Includes foundation, concealer, mascara, lip color, and blush in complementary shades for light skin tones.",
+    "specifications": [
+      {
+        "name": "Set Contents",
+        "value": "Foundation, concealer, mascara, lipstick, blush"
+      },
+      {
+        "name": "Coverage",
+        "value": "Light to medium, buildable coverage"
+      },
+      {
+        "name": "Finish",
+        "value": "Natural, skin-like finish"
+      },
+      {
+        "name": "Wear Time",
+        "value": "8-10 hours with normal activities"
+      },
+      {
+        "name": "Skin Compatibility",
+        "value": "Non-comedogenic, suitable for daily wear"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "NaturalBeauty",
+        "rating": 4,
+        "date": "2025-09-11",
+        "comment": "Perfect for everyday natural look, great quality",
+        "helpful": 18
+      }
+    ]
+  },
+  {
+    "categoryId": 8,
+    "sku": "CC-801-BSC-EXT",
+    "description": "Complete exterior car care kit with everything needed to wash, protect, and shine your vehicle. Includes premium car wash soap, protective wax, and microfiber cloths.",
+    "specifications": [
+      {
+        "name": "Kit Contents",
+        "value": "Car wash soap 500ml, wax 250ml, 3 microfiber cloths"
+      },
+      {
+        "name": "Coverage",
+        "value": "Sufficient for 10-15 washes"
+      },
+      {
+        "name": "Protection",
+        "value": "UV protection, water beading technology"
+      },
+      {
+        "name": "Application",
+        "value": "Easy application, no special tools required"
+      },
+      {
+        "name": "Safe For",
+        "value": "All paint types and finishes"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "CarEnthusiast",
+        "rating": 4,
+        "date": "2025-09-13",
+        "comment": "Good basic kit, car looks great after use",
+        "helpful": 22
+      }
+    ]
+  },
+  {
+    "categoryId": 8,
+    "sku": "CB-802-STD-350",
+    "description": "Reliable standard car battery with 350 cold cranking amps. Perfect replacement for most compact and mid-size vehicles with dependable starting power in all weather conditions.",
+    "specifications": [
+      {
+        "name": "Cold Cranking Amps",
+        "value": "350 CCA at 0\u00c2\u00b0F"
+      },
+      {
+        "name": "Reserve Capacity",
+        "value": "65 minutes"
+      },
+      {
+        "name": "Voltage",
+        "value": "12V DC"
+      },
+      {
+        "name": "Dimensions",
+        "value": "9.5 x 6.9 x 7.5 inches"
+      },
+      {
+        "name": "Temperature Range",
+        "value": "Operates -40\u00c2\u00b0F to 140\u00c2\u00b0F"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "DIYMechanic",
+        "rating": 4,
+        "date": "2025-09-09",
+        "comment": "Solid battery, reliable starting power",
+        "helpful": 17
+      }
+    ]
+  },
+  {
+    "categoryId": 8,
+    "sku": "EO-803-MIN-5W30",
+    "description": "High-quality mineral motor oil engineered for everyday driving conditions. Provides excellent engine protection and performance for gasoline engines with proven additive technology.",
+    "specifications": [
+      {
+        "name": "Viscosity Grade",
+        "value": "SAE 5W-30"
+      },
+      {
+        "name": "API Rating",
+        "value": "API SP, ILSAC GF-6A"
+      },
+      {
+        "name": "Engine Protection",
+        "value": "Wear protection, deposit control"
+      },
+      {
+        "name": "Oil Change Interval",
+        "value": "5,000 miles or 6 months"
+      },
+      {
+        "name": "Suitable For",
+        "value": "Most gasoline engines"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "RegularDriver",
+        "rating": 4,
+        "date": "2025-09-07",
+        "comment": "Good oil for regular maintenance, engine runs smooth",
+        "helpful": 15
+      }
+    ]
+  },
+  {
+    "categoryId": 9,
+    "sku": "VS-901-MUL-60",
+    "description": "Comprehensive daily multivitamin providing essential nutrients for overall health and wellness. Formulated with vitamins A, C, D, E, B-complex, and key minerals for daily nutritional support.",
+    "specifications": [
+      {
+        "name": "Serving Size",
+        "value": "1 tablet daily with food"
+      },
+      {
+        "name": "Key Nutrients",
+        "value": "23 vitamins and minerals"
+      },
+      {
+        "name": "Special Features",
+        "value": "Iron-free formula, easy to swallow"
+      },
+      {
+        "name": "Quality Standards",
+        "value": "Third-party tested, GMP certified"
+      },
+      {
+        "name": "Duration",
+        "value": "2-month supply"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "HealthConscious",
+        "rating": 4,
+        "date": "2025-09-15",
+        "comment": "Good daily vitamin, notice more energy",
+        "helpful": 24
+      }
+    ]
+  },
+  {
+    "categoryId": 9,
+    "sku": "FE-902-RST-BSC",
+    "description": "Versatile resistance band set perfect for home workouts and travel. Includes three resistance levels for progressive strength training and full-body conditioning.",
+    "specifications": [
+      {
+        "name": "Resistance Levels",
+        "value": "Light (10-35 lbs), Medium (40-60 lbs), Heavy (65-85 lbs)"
+      },
+      {
+        "name": "Material",
+        "value": "100% natural latex, tear-resistant"
+      },
+      {
+        "name": "Dimensions",
+        "value": "12-inch loop bands"
+      },
+      {
+        "name": "Exercises",
+        "value": "50+ exercises included in guide"
+      },
+      {
+        "name": "Portability",
+        "value": "Compact, travel-friendly design"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "HomeFitness",
+        "rating": 5,
+        "date": "2025-09-12",
+        "comment": "Excellent for home workouts, great resistance variety",
+        "helpful": 29
+      }
+    ]
+  },
+  {
+    "categoryId": 9,
+    "sku": "WT-903-GRN-20",
+    "description": "Premium organic green tea blend rich in antioxidants and natural energy. Carefully sourced leaves provide smooth, refreshing taste with health-supporting properties.",
+    "specifications": [
+      {
+        "name": "Tea Type",
+        "value": "Organic green tea blend"
+      },
+      {
+        "name": "Caffeine Content",
+        "value": "25-50mg per cup"
+      },
+      {
+        "name": "Antioxidants",
+        "value": "High EGCG and catechin content"
+      },
+      {
+        "name": "Brewing Instructions",
+        "value": "3-5 minutes in 175\u00c2\u00b0F water"
+      },
+      {
+        "name": "Certification",
+        "value": "USDA Organic, Fair Trade"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "TeaLover",
+        "rating": 5,
+        "date": "2025-09-10",
+        "comment": "Smooth taste, perfect for daily antioxidant boost",
+        "helpful": 20
+      }
+    ]
+  },
+  {
+    "categoryId": 10,
+    "sku": "NK-1001-SLV-PRL",
+    "description": "Elegant sterling silver necklace featuring a lustrous freshwater pearl pendant. Timeless design perfect for both casual and formal occasions with adjustable chain length.",
+    "specifications": [
+      {
+        "name": "Pearl Type",
+        "value": "6-7mm freshwater pearl"
+      },
+      {
+        "name": "Chain Style",
+        "value": "Delicate cable chain"
+      },
+      {
+        "name": "Clasp",
+        "value": "Spring ring clasp"
+      },
+      {
+        "name": "Adjustability",
+        "value": "16-18 inches adjustable"
+      },
+      {
+        "name": "Care Instructions",
+        "value": "Store separately, avoid chemicals"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "JewelryLover",
+        "rating": 5,
+        "date": "2025-09-14",
+        "comment": "Beautiful piece, pearl has lovely luster",
+        "helpful": 18
+      }
+    ]
+  },
+  {
+    "categoryId": 10,
+    "sku": "RG-1002-SLV-6",
+    "description": "Classic sterling silver band ring with polished finish. Versatile design suitable for everyday wear or stacking with other rings. Comfortable fit with smooth edges.",
+    "specifications": [
+      {
+        "name": "Band Width",
+        "value": "3mm comfort fit band"
+      },
+      {
+        "name": "Finish",
+        "value": "High polish with rhodium plating"
+      },
+      {
+        "name": "Ring Style",
+        "value": "Classic comfort fit band"
+      },
+      {
+        "name": "Sizing",
+        "value": "True to size, professional sizing recommended"
+      },
+      {
+        "name": "Maintenance",
+        "value": "Polish cloth included"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "EverydayWear",
+        "rating": 4,
+        "date": "2025-09-11",
+        "comment": "Simple and elegant, comfortable for daily wear",
+        "helpful": 16
+      }
+    ]
+  },
+  {
+    "categoryId": 10,
+    "sku": "ER-1003-SLV-STD",
+    "description": "Sparkling silver stud earrings featuring brilliant cubic zirconia stones. Hypoallergenic posts with secure butterfly backs, perfect for sensitive ears.",
+    "specifications": [
+      {
+        "name": "Stone Size",
+        "value": "5mm round cubic zirconia"
+      },
+      {
+        "name": "Setting",
+        "value": "4-prong secure setting"
+      },
+      {
+        "name": "Post Type",
+        "value": "Surgical steel posts"
+      },
+      {
+        "name": "Back Style",
+        "value": "Butterfly friction backs"
+      },
+      {
+        "name": "Hypoallergenic",
+        "value": "Nickel-free, safe for sensitive ears"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "SensitiveEars",
+        "rating": 5,
+        "date": "2025-09-08",
+        "comment": "No irritation, sparkle like real diamonds!",
+        "helpful": 23
+      }
+    ]
+  },
+  {
+    "categoryId": 11,
+    "sku": "RS-1101-BEG-8",
+    "description": "Comfortable running shoes designed for beginners and casual runners. Features cushioned midsole for impact absorption and breathable mesh upper for all-day comfort during training sessions.",
+    "specifications": [
+      {
+        "name": "Midsole Technology",
+        "value": "EVA foam cushioning system"
+      },
+      {
+        "name": "Upper Material",
+        "value": "Breathable mesh with synthetic overlays"
+      },
+      {
+        "name": "Outsole",
+        "value": "Durable rubber with flex grooves"
+      },
+      {
+        "name": "Drop",
+        "value": "10mm heel-to-toe drop"
+      },
+      {
+        "name": "Weight",
+        "value": "9.8 oz per shoe (size 9)"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "NewRunner",
+        "rating": 4,
+        "date": "2025-09-14",
+        "comment": "Great first pair of running shoes, very comfortable",
+        "helpful": 22
+      }
+    ]
+  },
+  {
+    "categoryId": 11,
+    "sku": "RS-1101-PRO-9",
+    "description": "High-performance running shoes with advanced stability features for serious runners. Engineered for overpronation control with responsive cushioning and durable construction.",
+    "specifications": [
+      {
+        "name": "Stability Features",
+        "value": "Medial post and guide rails"
+      },
+      {
+        "name": "Cushioning",
+        "value": "Dual-density midsole foam"
+      },
+      {
+        "name": "Upper Construction",
+        "value": "Engineered mesh with seamless overlays"
+      },
+      {
+        "name": "Durability",
+        "value": "High-abrasion rubber outsole"
+      },
+      {
+        "name": "Recommended Use",
+        "value": "Daily training, long distance running"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "MarathonRunner",
+        "rating": 5,
+        "date": "2025-09-12",
+        "comment": "Perfect stability control, great for long runs",
+        "helpful": 31
+      }
+    ]
+  },
+  {
+    "categoryId": 11,
+    "sku": "RS-1101-ELT-10",
+    "description": "Elite marathon racing shoes with carbon fiber plate technology. Designed for competitive runners seeking maximum energy return and propulsion efficiency.",
+    "specifications": [
+      {
+        "name": "Plate Technology",
+        "value": "Full-length carbon fiber plate"
+      },
+      {
+        "name": "Foam Technology",
+        "value": "ZoomX foam for energy return"
+      },
+      {
+        "name": "Weight",
+        "value": "6.8 oz per shoe (size 9)"
+      },
+      {
+        "name": "Stack Height",
+        "value": "39.5mm heel, 31.5mm forefoot"
+      },
+      {
+        "name": "Performance Focus",
+        "value": "Racing and speed work"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "EliteRunner",
+        "rating": 5,
+        "date": "2025-09-10",
+        "comment": "Amazing energy return, PR'd in these!",
+        "helpful": 28
+      }
+    ]
+  },
+  {
+    "categoryId": 11,
+    "sku": "CS-1102-CNV-7",
+    "description": "Classic canvas sneakers with timeless low-top design. Features vulcanized rubber sole and cotton canvas upper for casual everyday wear and vintage-inspired styling.",
+    "specifications": [
+      {
+        "name": "Construction",
+        "value": "Vulcanized rubber sole construction"
+      },
+      {
+        "name": "Lining",
+        "value": "Cotton canvas lining"
+      },
+      {
+        "name": "Insole",
+        "value": "Cushioned footbed with arch support"
+      },
+      {
+        "name": "Lacing",
+        "value": "Metal eyelets with cotton laces"
+      },
+      {
+        "name": "Style Heritage",
+        "value": "Classic vintage basketball design"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "VintageStyle",
+        "rating": 4,
+        "date": "2025-09-13",
+        "comment": "Love the classic look, goes with everything",
+        "helpful": 19
+      }
+    ]
+  },
+  {
+    "categoryId": 11,
+    "sku": "CS-1102-LTH-8",
+    "description": "Premium leather fashion sneakers combining casual comfort with sophisticated styling. Handcrafted details and premium materials make these perfect for smart-casual occasions.",
+    "specifications": [
+      {
+        "name": "Leather Quality",
+        "value": "Full-grain premium leather upper"
+      },
+      {
+        "name": "Craftsmanship",
+        "value": "Hand-stitched details and finishing"
+      },
+      {
+        "name": "Comfort Features",
+        "value": "Memory foam padded collar and tongue"
+      },
+      {
+        "name": "Sole Technology",
+        "value": "Flexible rubber cupsole"
+      },
+      {
+        "name": "Versatility",
+        "value": "Dress casual to smart casual occasions"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "StyleConscious",
+        "rating": 5,
+        "date": "2025-09-11",
+        "comment": "Beautiful craftsmanship, very comfortable",
+        "helpful": 25
+      }
+    ]
+  },
+  {
+    "categoryId": 11,
+    "sku": "CS-1102-SUE-9",
+    "description": "Luxurious suede designer sneakers with contemporary silhouette. Italian-crafted with attention to detail, featuring premium materials and modern comfort technology.",
+    "specifications": [
+      {
+        "name": "Suede Quality",
+        "value": "Italian premium suede upper"
+      },
+      {
+        "name": "Origin",
+        "value": "Handcrafted in Italy"
+      },
+      {
+        "name": "Comfort Technology",
+        "value": "OrthoLite footbed for all-day comfort"
+      },
+      {
+        "name": "Design Details",
+        "value": "Tonal stitching and metal hardware"
+      },
+      {
+        "name": "Care Instructions",
+        "value": "Suede brush and protector spray recommended"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "LuxuryFashion",
+        "rating": 5,
+        "date": "2025-09-08",
+        "comment": "Incredible quality, worth the investment",
+        "helpful": 33
+      }
+    ]
+  },
+  {
+    "categoryId": 11,
+    "sku": "FS-1103-OXF-8",
+    "description": "Traditional Oxford dress shoes with full-grain leather construction. Classic closed lacing system and leather sole provide timeless elegance for business and formal occasions.",
+    "specifications": [
+      {
+        "name": "Construction Method",
+        "value": "Goodyear welted construction"
+      },
+      {
+        "name": "Leather Grade",
+        "value": "Full-grain calfskin upper"
+      },
+      {
+        "name": "Sole Material",
+        "value": "Leather sole with rubber heel tap"
+      },
+      {
+        "name": "Lacing System",
+        "value": "Closed lacing Oxford style"
+      },
+      {
+        "name": "Break-in Period",
+        "value": "2-3 weeks for optimal comfort"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "BusinessPro",
+        "rating": 4,
+        "date": "2025-09-09",
+        "comment": "Classic style, professional appearance",
+        "helpful": 21
+      }
+    ]
+  },
+  {
+    "categoryId": 11,
+    "sku": "FS-1103-BRG-9",
+    "description": "Sophisticated brogue dress shoes featuring decorative perforations and premium leather construction. Combines traditional English styling with modern comfort features.",
+    "specifications": [
+      {
+        "name": "Brogue Style",
+        "value": "Full brogue with wingtip design"
+      },
+      {
+        "name": "Perforation Details",
+        "value": "Hand-punched decorative holes"
+      },
+      {
+        "name": "Leather Treatment",
+        "value": "Burnished leather finish"
+      },
+      {
+        "name": "Comfort Features",
+        "value": "Cushioned insole and padded collar"
+      },
+      {
+        "name": "Occasion Suitability",
+        "value": "Business casual to formal events"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "ClassicStyle",
+        "rating": 5,
+        "date": "2025-09-07",
+        "comment": "Beautiful detailing, very well made",
+        "helpful": 27
+      }
+    ]
+  },
+  {
+    "categoryId": 11,
+    "sku": "FS-1103-LFR-10",
+    "description": "Handcrafted Italian leather loafers with penny strap detail. Premium construction and buttery-soft leather provide unmatched comfort and sophistication for discerning gentlemen.",
+    "specifications": [
+      {
+        "name": "Italian Craftsmanship",
+        "value": "Hand-lasted in Florence, Italy"
+      },
+      {
+        "name": "Leather Origin",
+        "value": "Tuscan vegetable-tanned leather"
+      },
+      {
+        "name": "Construction",
+        "value": "Blake stitched for flexibility"
+      },
+      {
+        "name": "Comfort Technology",
+        "value": "Anatomical leather footbed"
+      },
+      {
+        "name": "Aging Character",
+        "value": "Develops beautiful patina over time"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "ItalianLeather",
+        "rating": 5,
+        "date": "2025-09-05",
+        "comment": "Exceptional quality, true Italian craftsmanship",
+        "helpful": 35
+      }
+    ]
+  },
+  {
+    "categoryId": 12,
+    "sku": "OS-1201-NUT-200",
+    "description": "Premium mixed nuts blend featuring almonds, walnuts, cashews, and Brazil nuts. Raw and unsalted for natural flavor and maximum nutritional benefits. Perfect healthy snack for energy and protein.",
+    "specifications": [
+      {
+        "name": "Nut Varieties",
+        "value": "Almonds, walnuts, cashews, Brazil nuts"
+      },
+      {
+        "name": "Processing",
+        "value": "Raw, unsalted, no additives"
+      },
+      {
+        "name": "Nutritional Highlights",
+        "value": "High protein, healthy fats, fiber"
+      },
+      {
+        "name": "Shelf Life",
+        "value": "12 months when stored properly"
+      },
+      {
+        "name": "Allergen Information",
+        "value": "Contains tree nuts"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "HealthySnacker",
+        "rating": 5,
+        "date": "2025-09-15",
+        "comment": "Great mix, fresh and crunchy nuts",
+        "helpful": 18
+      }
+    ]
+  },
+  {
+    "categoryId": 12,
+    "sku": "OS-1201-DFT-250",
+    "description": "Naturally sweet dried fruit medley containing apricots, dates, figs, raisins, and cranberries. No added sugar or preservatives, just pure fruit goodness for healthy snacking.",
+    "specifications": [
+      {
+        "name": "Fruit Selection",
+        "value": "Apricots, dates, figs, golden raisins, cranberries"
+      },
+      {
+        "name": "Processing Method",
+        "value": "Sun-dried, no sulfur dioxide"
+      },
+      {
+        "name": "Sweetness",
+        "value": "Natural fruit sugars only"
+      },
+      {
+        "name": "Texture",
+        "value": "Chewy with varied textures"
+      },
+      {
+        "name": "Usage Ideas",
+        "value": "Snacking, baking, trail mix addition"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "FruitLover",
+        "rating": 4,
+        "date": "2025-09-12",
+        "comment": "Naturally sweet, great variety of fruits",
+        "helpful": 16
+      }
+    ]
+  },
+  {
+    "categoryId": 12,
+    "sku": "OS-1201-TRL-300",
+    "description": "High-energy trail mix combining premium nuts, dried fruits, and dark chocolate pieces. Balanced blend provides sustained energy for outdoor activities and active lifestyles.",
+    "specifications": [
+      {
+        "name": "Energy Profile",
+        "value": "High protein, healthy fats, natural carbs"
+      },
+      {
+        "name": "Ingredient Balance",
+        "value": "40% nuts, 35% fruits, 25% dark chocolate"
+      },
+      {
+        "name": "Activity Focus",
+        "value": "Hiking, camping, sports, fitness"
+      },
+      {
+        "name": "Portion Control",
+        "value": "Approximately 10 servings per package"
+      },
+      {
+        "name": "Storage",
+        "value": "Cool, dry place for optimal freshness"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "OutdoorEnthusiast",
+        "rating": 5,
+        "date": "2025-09-10",
+        "comment": "Perfect for hiking, great energy boost",
+        "helpful": 24
+      }
+    ]
+  },
+  {
+    "categoryId": 12,
+    "sku": "PG-1202-WHT-500",
+    "description": "Premium whole wheat spaghetti made from 100% durum wheat semolina. Higher fiber and protein content than regular pasta, with traditional Italian texture and cooking properties.",
+    "specifications": [
+      {
+        "name": "Wheat Type",
+        "value": "100% whole durum wheat semolina"
+      },
+      {
+        "name": "Nutritional Benefits",
+        "value": "High fiber, protein, B vitamins"
+      },
+      {
+        "name": "Cooking Time",
+        "value": "10-12 minutes al dente"
+      },
+      {
+        "name": "Origin",
+        "value": "Made in Italy using traditional methods"
+      },
+      {
+        "name": "Texture",
+        "value": "Firm bite, excellent sauce adherence"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "PastaLover",
+        "rating": 4,
+        "date": "2025-09-13",
+        "comment": "Great texture, healthier than regular pasta",
+        "helpful": 19
+      }
+    ]
+  },
+  {
+    "categoryId": 12,
+    "sku": "PG-1202-QNA-400",
+    "description": "Premium white quinoa sourced directly from Peruvian highlands. Complete protein grain with all nine essential amino acids. Versatile superfood perfect for salads, bowls, and side dishes.",
+    "specifications": [
+      {
+        "name": "Protein Quality",
+        "value": "Complete protein with all essential amino acids"
+      },
+      {
+        "name": "Source Region",
+        "value": "Andean highlands of Peru"
+      },
+      {
+        "name": "Cooking Instructions",
+        "value": "15-20 minutes, 2:1 water ratio"
+      },
+      {
+        "name": "Nutritional Profile",
+        "value": "High protein, fiber, iron, magnesium"
+      },
+      {
+        "name": "Culinary Uses",
+        "value": "Salads, bowls, soups, side dishes"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "SuperfoodFan",
+        "rating": 5,
+        "date": "2025-09-11",
+        "comment": "High quality quinoa, cooks perfectly fluffy",
+        "helpful": 23
+      }
+    ]
+  },
+  {
+    "categoryId": 12,
+    "sku": "PG-1202-RSO-1KG",
+    "description": "Authentic Italian Arborio rice ideal for creamy risottos. Short-grain rice with high starch content creates the perfect creamy texture while maintaining individual grain integrity.",
+    "specifications": [
+      {
+        "name": "Rice Variety",
+        "value": "Arborio short-grain rice"
+      },
+      {
+        "name": "Starch Content",
+        "value": "High amylopectin for creaminess"
+      },
+      {
+        "name": "Origin",
+        "value": "Po Valley, Northern Italy"
+      },
+      {
+        "name": "Cooking Method",
+        "value": "Slow absorption cooking for risotto"
+      },
+      {
+        "name": "Texture Result",
+        "value": "Creamy exterior, firm center (al dente)"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "ItalianCook",
+        "rating": 5,
+        "date": "2025-09-08",
+        "comment": "Perfect for risotto, authentic Italian quality",
+        "helpful": 27
+      }
+    ]
+  },
+  {
+    "categoryId": 12,
+    "sku": "BV-1203-COF-250",
+    "description": "Single-origin Colombian coffee beans with medium roast profile. Hand-picked beans from high-altitude farms deliver balanced flavor with notes of chocolate and caramel. Perfect for drip or espresso brewing.",
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "Huila region, Colombia, 1,800m altitude"
+      },
+      {
+        "name": "Roast Profile",
+        "value": "Medium roast, City+ level"
+      },
+      {
+        "name": "Flavor Notes",
+        "value": "Chocolate, caramel, mild citrus acidity"
+      },
+      {
+        "name": "Processing",
+        "value": "Washed process, sun-dried"
+      },
+      {
+        "name": "Brewing Recommendations",
+        "value": "Drip, pour-over, espresso"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "CoffeeConnoisseur",
+        "rating": 5,
+        "date": "2025-09-14",
+        "comment": "Excellent flavor profile, smooth and balanced",
+        "helpful": 29
+      }
+    ]
+  },
+  {
+    "categoryId": 12,
+    "sku": "BV-1203-TEA-50",
+    "description": "Premium organic green tea with jasmine flowers for delicate floral aroma. Traditional Chinese scenting process creates layered fragrance while maintaining green tea's health benefits and antioxidant properties.",
+    "specifications": [
+      {
+        "name": "Tea Base",
+        "value": "Organic green tea leaves"
+      },
+      {
+        "name": "Scenting Process",
+        "value": "Traditional jasmine flower scenting"
+      },
+      {
+        "name": "Caffeine Level",
+        "value": "Medium (25-50mg per cup)"
+      },
+      {
+        "name": "Brewing Temperature",
+        "value": "175\u00c2\u00b0F for optimal flavor extraction"
+      },
+      {
+        "name": "Health Benefits",
+        "value": "Antioxidants, metabolism support"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "TeaCeremony",
+        "rating": 4,
+        "date": "2025-09-12",
+        "comment": "Beautiful floral aroma, very relaxing",
+        "helpful": 21
+      }
+    ]
+  },
+  {
+    "categoryId": 12,
+    "sku": "BV-1203-JCE-1L",
+    "description": "Fresh cold-pressed orange juice blend made from Valencia and Navel oranges. No added sugars or preservatives, just pure fruit juice with natural vitamin C and refreshing citrus flavor.",
+    "specifications": [
+      {
+        "name": "Orange Varieties",
+        "value": "Valencia and Navel orange blend"
+      },
+      {
+        "name": "Processing Method",
+        "value": "Cold-pressed to retain nutrients"
+      },
+      {
+        "name": "Shelf Life",
+        "value": "7 days refrigerated"
+      },
+      {
+        "name": "Vitamin Content",
+        "value": "High natural vitamin C"
+      },
+      {
+        "name": "Purity",
+        "value": "100% pure juice, no additives"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "FreshJuice",
+        "rating": 4,
+        "date": "2025-09-09",
+        "comment": "Tastes like fresh oranges, very refreshing",
+        "helpful": 17
+      }
+    ]
+  },
+  {
+    "categoryId": 13,
+    "sku": "WS-1301-PEN-12",
+    "description": "Smooth-writing ballpoint pens with reliable ink flow and comfortable grip. Features quick-drying ink that won't smudge and ergonomic barrel design for extended writing sessions.",
+    "specifications": [
+      {
+        "name": "Ink Technology",
+        "value": "Oil-based ballpoint, quick-drying"
+      },
+      {
+        "name": "Tip Size",
+        "value": "1.0mm medium point"
+      },
+      {
+        "name": "Barrel Design",
+        "value": "Ergonomic with rubber grip zone"
+      },
+      {
+        "name": "Ink Capacity",
+        "value": "1.2km average writing length per pen"
+      },
+      {
+        "name": "Quality Standards",
+        "value": "ISO 12757-2 compliant"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "OfficeManager",
+        "rating": 4,
+        "date": "2025-09-15",
+        "comment": "Reliable pens for daily office use, smooth writing",
+        "helpful": 16
+      }
+    ]
+  },
+  {
+    "categoryId": 13,
+    "sku": "WS-1301-MRK-8",
+    "description": "Vibrant highlighter set with chisel tip design for both broad highlighting and fine underlining. Quick-drying, non-toxic ink in assorted colors for color-coding and organization.",
+    "specifications": [
+      {
+        "name": "Tip Design",
+        "value": "Chisel tip for broad and fine lines"
+      },
+      {
+        "name": "Color Selection",
+        "value": "Yellow, pink, blue, green, orange, purple, red, mint"
+      },
+      {
+        "name": "Ink Properties",
+        "value": "Water-based, quick-drying, non-bleed"
+      },
+      {
+        "name": "Cap Design",
+        "value": "Ventilated safety caps"
+      },
+      {
+        "name": "Usage",
+        "value": "Paper highlighting, color-coding systems"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "StudyHelper",
+        "rating": 5,
+        "date": "2025-09-13",
+        "comment": "Perfect colors for organizing notes, doesn't bleed",
+        "helpful": 22
+      }
+    ]
+  },
+  {
+    "categoryId": 13,
+    "sku": "WS-1301-PCL-24",
+    "description": "Professional drawing pencil set with range from hard to soft leads. Includes graphite pencils from 2H to 8B for sketching, shading, and detailed artwork with consistent quality leads.",
+    "specifications": [
+      {
+        "name": "Lead Range",
+        "value": "2H, H, F, HB, B, 2B, 3B, 4B, 5B, 6B, 7B, 8B"
+      },
+      {
+        "name": "Lead Quality",
+        "value": "High-grade graphite, break-resistant"
+      },
+      {
+        "name": "Barrel",
+        "value": "Cedar wood with comfortable grip"
+      },
+      {
+        "name": "Sharpening",
+        "value": "Compatible with standard sharpeners"
+      },
+      {
+        "name": "Art Applications",
+        "value": "Sketching, drawing, shading, technical drawing"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "ArtStudent",
+        "rating": 5,
+        "date": "2025-09-11",
+        "comment": "Great range of hardness, perfect for art class",
+        "helpful": 28
+      }
+    ]
+  },
+  {
+    "categoryId": 13,
+    "sku": "OR-1302-FLD-25",
+    "description": "Standard letter-size manila file folders with reinforced tabs. Durable construction for organizing documents in filing cabinets, desks, or storage boxes with clear labeling space.",
+    "specifications": [
+      {
+        "name": "Paper Weight",
+        "value": "11-pt manila stock"
+      },
+      {
+        "name": "Tab Position",
+        "value": "1/3 cut tabs in assorted positions"
+      },
+      {
+        "name": "Scoring",
+        "value": "Pre-scored for 3/4-inch expansion"
+      },
+      {
+        "name": "Dimensions",
+        "value": "9.5 x 11.75 inches"
+      },
+      {
+        "name": "Capacity",
+        "value": "Up to 75 sheets per folder"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "OfficeOrganizer",
+        "rating": 4,
+        "date": "2025-09-14",
+        "comment": "Good quality folders, perfect for filing system",
+        "helpful": 18
+      }
+    ]
+  },
+  {
+    "categoryId": 13,
+    "sku": "OR-1302-BND-3",
+    "description": "Durable 3-ring binders with clear view covers for customization. Heavy-duty construction with metal rings and interior pockets for comprehensive document organization and presentation.",
+    "specifications": [
+      {
+        "name": "Ring Capacity",
+        "value": "1-inch diameter rings"
+      },
+      {
+        "name": "Paper Capacity",
+        "value": "175 sheets of 20lb paper"
+      },
+      {
+        "name": "Cover Material",
+        "value": "Polypropylene with clear overlay"
+      },
+      {
+        "name": "Interior Features",
+        "value": "Two interior pockets"
+      },
+      {
+        "name": "Ring Type",
+        "value": "Round rings with easy-open triggers"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "ProjectManager",
+        "rating": 4,
+        "date": "2025-09-12",
+        "comment": "Sturdy binders, great for project documentation",
+        "helpful": 20
+      }
+    ]
+  },
+  {
+    "categoryId": 13,
+    "sku": "OR-1302-STK-100",
+    "description": "Self-adhesive sticky notes in classic yellow with reliable adhesive that sticks securely and removes cleanly. Perfect for reminders, bookmarking, and temporary notes that won't damage surfaces.",
+    "specifications": [
+      {
+        "name": "Adhesive Type",
+        "value": "Repositionable, removable adhesive"
+      },
+      {
+        "name": "Paper Quality",
+        "value": "Smooth writing surface"
+      },
+      {
+        "name": "Pad Binding",
+        "value": "Strong binding that prevents pad separation"
+      },
+      {
+        "name": "Surface Compatibility",
+        "value": "Paper, monitors, walls, most surfaces"
+      },
+      {
+        "name": "Repositioning",
+        "value": "Can be repositioned multiple times"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "BusyExecutive",
+        "rating": 5,
+        "date": "2025-09-10",
+        "comment": "Essential for my daily organization, stick well",
+        "helpful": 25
+      }
+    ]
+  },
+  {
+    "categoryId": 13,
+    "sku": "PP-1303-CPY-500",
+    "description": "High-quality copy paper suitable for everyday printing, copying, and writing. Bright white finish with smooth surface ensures crisp text and clear images from inkjet and laser printers.",
+    "specifications": [
+      {
+        "name": "Brightness",
+        "value": "92 brightness rating"
+      },
+      {
+        "name": "Opacity",
+        "value": "High opacity prevents show-through"
+      },
+      {
+        "name": "Printer Compatibility",
+        "value": "Inkjet, laser, copier suitable"
+      },
+      {
+        "name": "Jam Prevention",
+        "value": "Precision cut edges reduce jams"
+      },
+      {
+        "name": "Environmental",
+        "value": "Made from sustainable forest sources"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "OfficeSupply",
+        "rating": 4,
+        "date": "2025-09-13",
+        "comment": "Good quality paper, works well in all printers",
+        "helpful": 19
+      }
+    ]
+  },
+  {
+    "categoryId": 13,
+    "sku": "PP-1303-NTB-3",
+    "description": "College-ruled spiral notebooks with durable covers and perforated pages. Wire-o binding allows pages to lay flat for comfortable writing, with margin lines for organized note-taking.",
+    "specifications": [
+      {
+        "name": "Ruling",
+        "value": "College ruled (7.1mm line spacing)"
+      },
+      {
+        "name": "Paper Quality",
+        "value": "15lb white paper, smooth writing surface"
+      },
+      {
+        "name": "Perforation",
+        "value": "Micro-perforated for clean removal"
+      },
+      {
+        "name": "Cover Material",
+        "value": "Coated cardstock covers"
+      },
+      {
+        "name": "Binding",
+        "value": "Wire-o spiral binding for durability"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "College Student",
+        "rating": 4,
+        "date": "2025-09-11",
+        "comment": "Great for class notes, pages tear out cleanly",
+        "helpful": 17
+      }
+    ]
+  },
+  {
+    "categoryId": 13,
+    "sku": "PP-1303-LGL-100",
+    "description": "Professional legal pads with canary yellow paper and blue margin lines. Perforation at top allows clean sheet removal, with rigid chipboard backing for stable writing surface.",
+    "specifications": [
+      {
+        "name": "Paper Color",
+        "value": "Canary yellow with blue ruling"
+      },
+      {
+        "name": "Line Spacing",
+        "value": "Wide ruled (8.7mm spacing)"
+      },
+      {
+        "name": "Backing",
+        "value": "Rigid chipboard for writing stability"
+      },
+      {
+        "name": "Top Binding",
+        "value": "Strong adhesive binding"
+      },
+      {
+        "name": "Professional Use",
+        "value": "Legal, business, professional writing"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "LawyerLife",
+        "rating": 5,
+        "date": "2025-09-08",
+        "comment": "Classic legal pads, perfect for client meetings",
+        "helpful": 24
+      }
+    ]
+  },
+  {
+    "categoryId": 14,
+    "sku": "GT-1401-PRN-1",
+    "description": "Professional-grade pruning shears with precision-ground stainless steel blades. Ergonomic handles reduce hand fatigue during extended use, perfect for trimming roses, shrubs, and small branches.",
+    "specifications": [
+      {
+        "name": "Blade Material",
+        "value": "High-carbon stainless steel"
+      },
+      {
+        "name": "Cutting Capacity",
+        "value": "Up to 3/4 inch diameter branches"
+      },
+      {
+        "name": "Handle Grip",
+        "value": "Non-slip ergonomic cushion grips"
+      },
+      {
+        "name": "Blade Coating",
+        "value": "Non-stick coating for easy cleaning"
+      },
+      {
+        "name": "Maintenance",
+        "value": "Replaceable blades and springs"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "GardenPro",
+        "rating": 5,
+        "date": "2025-09-15",
+        "comment": "Sharp blades, comfortable grip, cuts cleanly",
+        "helpful": 26
+      }
+    ]
+  },
+  {
+    "categoryId": 14,
+    "sku": "GT-1401-TRW-1",
+    "description": "Essential hand tool set including trowel, transplanter, and cultivator. Cast-aluminum heads resist rust and bending, with comfortable soft-grip handles for precision garden work.",
+    "specifications": [
+      {
+        "name": "Tool Set",
+        "value": "Trowel, transplanter, hand cultivator"
+      },
+      {
+        "name": "Head Material",
+        "value": "Cast-aluminum, rust-resistant"
+      },
+      {
+        "name": "Handle Construction",
+        "value": "Polished hardwood with soft grip"
+      },
+      {
+        "name": "Durability Features",
+        "value": "Reinforced neck construction"
+      },
+      {
+        "name": "Storage",
+        "value": "Hanging holes for storage organization"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "WeekendGardener",
+        "rating": 4,
+        "date": "2025-09-13",
+        "comment": "Good basic tools, comfortable to use",
+        "helpful": 18
+      }
+    ]
+  },
+  {
+    "categoryId": 14,
+    "sku": "GT-1401-GLV-1",
+    "description": "Premium gardening gloves with leather palm for durability and dexterity. Water-resistant coating protects hands from moisture and thorns while maintaining sensitivity for delicate garden tasks.",
+    "specifications": [
+      {
+        "name": "Palm Material",
+        "value": "Premium grain leather"
+      },
+      {
+        "name": "Back Construction",
+        "value": "Breathable fabric with elastic cuff"
+      },
+      {
+        "name": "Water Resistance",
+        "value": "Treated leather resists moisture"
+      },
+      {
+        "name": "Grip Enhancement",
+        "value": "Textured palm for secure tool grip"
+      },
+      {
+        "name": "Comfort Features",
+        "value": "Pre-curved fingers reduce hand fatigue"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "ThornyTasks",
+        "rating": 5,
+        "date": "2025-09-11",
+        "comment": "Durable gloves, great for rose pruning",
+        "helpful": 22
+      }
+    ]
+  },
+  {
+    "categoryId": 18,
+    "sku": "BC-1801-DPR-1",
+    "description": "Premium baby diapers with 12-hour protection technology. Ultra-soft materials with wetness indicator and stretchy sides for comfortable fit and secure leak protection.",
+    "specifications": [
+      {
+        "name": "Absorption Technology",
+        "value": "3 Extra Absorb Channels"
+      },
+      {
+        "name": "Comfort Features",
+        "value": "Soft cotton-like feel, hypoallergenic"
+      },
+      {
+        "name": "Fit Technology",
+        "value": "StretchFlex sides with secure tabs"
+      },
+      {
+        "name": "Wetness Indicator",
+        "value": "Color-changing indicator"
+      },
+      {
+        "name": "Dermatologist Tested",
+        "value": "Gentle on sensitive skin"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "NewMom",
+        "rating": 5,
+        "date": "2025-09-15",
+        "comment": "No leaks, baby sleeps through the night!",
+        "helpful": 34
+      }
+    ]
+  },
+  {
+    "categoryId": 18,
+    "sku": "BC-1801-WPS-1",
+    "description": "Gentle baby wipes with 99% water formula for sensitive skin. Thick, soft texture with flip-top packaging keeps wipes fresh and accessible for diaper changes.",
+    "specifications": [
+      {
+        "name": "Formula",
+        "value": "99% purified water with aloe"
+      },
+      {
+        "name": "Skin Safety",
+        "value": "Hypoallergenic, alcohol-free, fragrance-free"
+      },
+      {
+        "name": "Texture",
+        "value": "Extra thick and soft for gentle cleaning"
+      },
+      {
+        "name": "Packaging",
+        "value": "Flip-top for one-handed use"
+      },
+      {
+        "name": "Testing",
+        "value": "Pediatrician and dermatologist tested"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "SensitiveSkinMom",
+        "rating": 5,
+        "date": "2025-09-12",
+        "comment": "Perfect for my baby's sensitive skin",
+        "helpful": 28
+      }
+    ]
+  },
+  {
+    "categoryId": 18,
+    "sku": "BC-1801-FML-1",
+    "description": "Complete nutrition infant formula with iron fortification. Designed to support brain and eye development with DHA and ARA, easy to digest for growing babies.",
+    "specifications": [
+      {
+        "name": "Nutritional Profile",
+        "value": "Complete nutrition modeled after breast milk"
+      },
+      {
+        "name": "Brain Development",
+        "value": "DHA and ARA for cognitive support"
+      },
+      {
+        "name": "Iron Content",
+        "value": "Iron-fortified for healthy development"
+      },
+      {
+        "name": "Digestibility",
+        "value": "Gentle proteins for easy digestion"
+      },
+      {
+        "name": "Preparation",
+        "value": "Easy-mix powder, no lumps"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "FirstTimeDad",
+        "rating": 4,
+        "date": "2025-09-10",
+        "comment": "Baby is thriving, mixes easily",
+        "helpful": 25
+      }
+    ]
+  },
+  {
+    "categoryId": 18,
+    "sku": "KT-1802-BLK-1",
+    "description": "Creative building blocks set that promotes STEM learning and imaginative play. Large, safe pieces perfect for developing fine motor skills and spatial reasoning in young children.",
+    "specifications": [
+      {
+        "name": "Educational Value",
+        "value": "STEM learning, creativity, problem-solving"
+      },
+      {
+        "name": "Safety Standards",
+        "value": "Large pieces prevent choking, rounded edges"
+      },
+      {
+        "name": "Material Quality",
+        "value": "BPA-free, food-grade plastic"
+      },
+      {
+        "name": "Compatibility",
+        "value": "Compatible with major building block brands"
+      },
+      {
+        "name": "Storage",
+        "value": "Convenient storage container included"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "PreschoolTeacher",
+        "rating": 5,
+        "date": "2025-09-13",
+        "comment": "Kids love building with these, great for development",
+        "helpful": 31
+      }
+    ]
+  },
+  {
+    "categoryId": 18,
+    "sku": "KT-1802-ART-1",
+    "description": "Complete kids art set with washable crayons, markers, and drawing paper. Non-toxic materials designed for creative expression and artistic skill development in children.",
+    "specifications": [
+      {
+        "name": "Contents",
+        "value": "24 crayons, 12 markers, colored pencils, paper"
+      },
+      {
+        "name": "Safety Features",
+        "value": "Non-toxic, washable, AP certified"
+      },
+      {
+        "name": "Age Appropriateness",
+        "value": "Thick grips for small hands"
+      },
+      {
+        "name": "Clean-up",
+        "value": "Washable from skin and most fabrics"
+      },
+      {
+        "name": "Storage Case",
+        "value": "Portable carrying case with compartments"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "ArtisticMom",
+        "rating": 4,
+        "date": "2025-09-11",
+        "comment": "Great variety, washes off everything!",
+        "helpful": 22
+      }
+    ]
+  },
+  {
+    "categoryId": 18,
+    "sku": "KT-1802-PLH-1",
+    "description": "Wooden play kitchen with realistic details and 20+ accessories. Encourages imaginative play and social skills while teaching basic life skills through pretend cooking activities.",
+    "specifications": [
+      {
+        "name": "Construction",
+        "value": "Solid wood construction with smooth finish"
+      },
+      {
+        "name": "Features",
+        "value": "Turning knobs, opening doors, storage spaces"
+      },
+      {
+        "name": "Accessories",
+        "value": "Pots, pans, utensils, play food items"
+      },
+      {
+        "name": "Educational Value",
+        "value": "Role play, social skills, creativity"
+      },
+      {
+        "name": "Assembly",
+        "value": "Adult assembly required, detailed instructions"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "PlayroomDesigner",
+        "rating": 5,
+        "date": "2025-09-09",
+        "comment": "Beautiful quality, kids play with it for hours",
+        "helpful": 29
+      }
+    ]
+  },
+  {
+    "categoryId": 18,
+    "sku": "BG-1803-STR-1",
+    "description": "All-terrain travel system stroller with car seat compatibility. Features one-hand fold, large storage basket, and smooth ride for urban and outdoor adventures.",
+    "specifications": [
+      {
+        "name": "Weight Capacity",
+        "value": "50 lbs child plus 10 lbs storage"
+      },
+      {
+        "name": "Fold Mechanism",
+        "value": "One-hand fold with auto-lock"
+      },
+      {
+        "name": "Wheel System",
+        "value": "All-terrain wheels with suspension"
+      },
+      {
+        "name": "Storage",
+        "value": "Large basket plus parent console"
+      },
+      {
+        "name": "Compatibility",
+        "value": "Compatible with major car seat brands"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "ActiveParent",
+        "rating": 4,
+        "date": "2025-09-14",
+        "comment": "Smooth ride, folds easily, great storage",
+        "helpful": 27
+      }
+    ]
+  },
+  {
+    "categoryId": 18,
+    "sku": "BG-1803-CAR-1",
+    "description": "Infant car seat with 5-point safety harness and side-impact protection. Easy installation with stay-in-car base and comfortable padding for baby's safety and comfort.",
+    "specifications": [
+      {
+        "name": "Safety Standards",
+        "value": "Exceeds federal safety standards"
+      },
+      {
+        "name": "Installation",
+        "value": "LATCH system with stay-in-car base"
+      },
+      {
+        "name": "Protection Features",
+        "value": "Side-impact protection, energy-absorbing foam"
+      },
+      {
+        "name": "Comfort",
+        "value": "Removable newborn insert and padding"
+      },
+      {
+        "name": "Convenience",
+        "value": "Ergonomic handle, machine-washable cover"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "SafetyFirst",
+        "rating": 5,
+        "date": "2025-09-08",
+        "comment": "Easy installation, baby seems comfortable",
+        "helpful": 33
+      }
+    ]
+  },
+  {
+    "categoryId": 18,
+    "sku": "BG-1803-CRB-1",
+    "description": "Convertible 4-in-1 crib that grows with your child from infant to toddler. Solid pine construction with non-toxic finish ensures safety and durability for years of use.",
+    "specifications": [
+      {
+        "name": "Conversion Stages",
+        "value": "Crib, toddler bed, daybed, full-size bed"
+      },
+      {
+        "name": "Wood Type",
+        "value": "Solid pine with non-toxic finish"
+      },
+      {
+        "name": "Safety Features",
+        "value": "Fixed sides, JPMA certified"
+      },
+      {
+        "name": "Mattress Support",
+        "value": "4 adjustable mattress heights"
+      },
+      {
+        "name": "Hardware",
+        "value": "All conversion hardware included"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "FurnitureQuality",
+        "rating": 5,
+        "date": "2025-09-06",
+        "comment": "Solid construction, will last for years",
+        "helpful": 35
+      }
+    ]
+  },
+  {
+    "categoryId": 17,
+    "sku": "SI-1701-GTR-1",
+    "description": "Full-size acoustic guitar with solid spruce top for rich, resonant tone. Classic dreadnought body shape provides balanced sound perfect for strumming and fingerpicking styles.",
+    "specifications": [
+      {
+        "name": "Top Wood",
+        "value": "Solid spruce top"
+      },
+      {
+        "name": "Back & Sides",
+        "value": "Mahogany laminate"
+      },
+      {
+        "name": "Neck Construction",
+        "value": "Mahogany neck with rosewood fingerboard"
+      },
+      {
+        "name": "Hardware",
+        "value": "Chrome-plated tuning machines"
+      },
+      {
+        "name": "Scale Length",
+        "value": "25.5 inches"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "BeginnerGuitarist",
+        "rating": 4,
+        "date": "2025-09-15",
+        "comment": "Great first guitar, sounds wonderful",
+        "helpful": 28
+      }
+    ]
+  },
+  {
+    "categoryId": 17,
+    "sku": "SI-1701-VLN-1",
+    "description": "Student violin outfit with hand-carved spruce top and maple back. Includes quality bow, rosin, and protective case, perfect for beginning violinists and music students.",
+    "specifications": [
+      {
+        "name": "Top Material",
+        "value": "Hand-selected spruce"
+      },
+      {
+        "name": "Back Construction",
+        "value": "Flamed maple back and sides"
+      },
+      {
+        "name": "Fingerboard",
+        "value": "Ebony fingerboard and chinrest"
+      },
+      {
+        "name": "Bow Specification",
+        "value": "Brazil wood bow with horsehair"
+      },
+      {
+        "name": "Case Features",
+        "value": "Lightweight foam case with straps"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "ViolinTeacher",
+        "rating": 5,
+        "date": "2025-09-12",
+        "comment": "Excellent student instrument, great setup",
+        "helpful": 32
+      }
+    ]
+  },
+  {
+    "categoryId": 17,
+    "sku": "SI-1701-UKE-1",
+    "description": "Concert ukulele with mahogany body for warm, balanced tone. Traditional construction with modern precision for excellent playability and authentic Hawaiian sound.",
+    "specifications": [
+      {
+        "name": "Body Size",
+        "value": "Concert size (23 inches overall)"
+      },
+      {
+        "name": "Tone Woods",
+        "value": "Mahogany top, back, and sides"
+      },
+      {
+        "name": "Neck Material",
+        "value": "Mahogany neck with rosewood fingerboard"
+      },
+      {
+        "name": "String Type",
+        "value": "Aquila Nylgut strings"
+      },
+      {
+        "name": "Tuning Stability",
+        "value": "Geared tuning machines"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "UkuleleFan",
+        "rating": 4,
+        "date": "2025-09-10",
+        "comment": "Beautiful warm tone, easy to play",
+        "helpful": 21
+      }
+    ]
+  },
+  {
+    "categoryId": 17,
+    "sku": "WI-1702-FLT-1",
+    "description": "Student C flute with closed holes for comfortable learning experience. Nickel-plated body resists tarnish while providing clear, bright tone suitable for band and orchestral playing.",
+    "specifications": [
+      {
+        "name": "Key Configuration",
+        "value": "C flute with closed holes"
+      },
+      {
+        "name": "Body Material",
+        "value": "Silver-plated body and head joint"
+      },
+      {
+        "name": "Mechanism",
+        "value": "Plateau keys with springs"
+      },
+      {
+        "name": "Tone Quality",
+        "value": "Clear, bright projection"
+      },
+      {
+        "name": "Storage",
+        "value": "Molded hard case with plush lining"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "BandDirector",
+        "rating": 4,
+        "date": "2025-09-13",
+        "comment": "Reliable student instrument, good intonation",
+        "helpful": 25
+      }
+    ]
+  },
+  {
+    "categoryId": 17,
+    "sku": "WI-1702-CLR-1",
+    "description": "Beginner Bb clarinet with ABS resin body for durability and consistent tone. Complete with mouthpiece, ligature, and reed starter pack for immediate playability.",
+    "specifications": [
+      {
+        "name": "Body Material",
+        "value": "High-grade ABS resin"
+      },
+      {
+        "name": "Key System",
+        "value": "17 keys, 6 rings"
+      },
+      {
+        "name": "Mouthpiece",
+        "value": "Hard rubber mouthpiece included"
+      },
+      {
+        "name": "Reed Pack",
+        "value": "Box of 10 beginner reeds"
+      },
+      {
+        "name": "Maintenance",
+        "value": "Cleaning swab and cork grease included"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "MusicStudent",
+        "rating": 5,
+        "date": "2025-09-11",
+        "comment": "Great starter clarinet, easy to assemble and play",
+        "helpful": 30
+      }
+    ]
+  },
+  {
+    "categoryId": 21,
+    "sku": "PD-2101-BAL-1",
+    "description": "Complete balloon decoration kit with assorted colors and sizes for festive party atmosphere. Includes balloon pump and ribbon for easy setup and professional-looking displays.",
+    "specifications": [
+      {
+        "name": "Balloon Variety",
+        "value": "Latex balloons in 8 colors and 3 sizes"
+      },
+      {
+        "name": "Pump Included",
+        "value": "Hand pump for easy inflation"
+      },
+      {
+        "name": "Accessories",
+        "value": "100 feet of ribbon, balloon clips"
+      },
+      {
+        "name": "Color Scheme",
+        "value": "Rainbow mix suitable for all occasions"
+      },
+      {
+        "name": "Latex Quality",
+        "value": "Biodegradable natural latex"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "PartyPlanner",
+        "rating": 5,
+        "date": "2025-09-15",
+        "comment": "Perfect for birthday parties, great variety!",
+        "helpful": 32
+      }
+    ]
+  },
+  {
+    "categoryId": 21,
+    "sku": "PD-2101-BAN-1",
+    "description": "Festive metallic paper banner with pre-cut letters for customizable party messages. Weather-resistant finish suitable for indoor and outdoor celebrations.",
+    "specifications": [
+      {
+        "name": "Material",
+        "value": "Metallic foil paper with cardstock backing"
+      },
+      {
+        "name": "Letter Set",
+        "value": "Complete alphabet plus numbers 0-9"
+      },
+      {
+        "name": "Length",
+        "value": "Up to 6 feet when assembled"
+      },
+      {
+        "name": "Weather Resistance",
+        "value": "Suitable for outdoor use"
+      },
+      {
+        "name": "Assembly",
+        "value": "Easy threading system with cord included"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "EventDecorator",
+        "rating": 4,
+        "date": "2025-09-12",
+        "comment": "Looks great, easy to customize messages",
+        "helpful": 26
+      }
+    ]
+  },
+  {
+    "categoryId": 21,
+    "sku": "PD-2101-LIT-1",
+    "description": "LED string lights with 8 lighting modes for versatile party ambiance. Battery powered for easy installation anywhere, with timer function for automatic operation.",
+    "specifications": [
+      {
+        "name": "LED Count",
+        "value": "100 warm white LEDs"
+      },
+      {
+        "name": "Power Source",
+        "value": "3 AA batteries (6-8 hours runtime)"
+      },
+      {
+        "name": "Lighting Modes",
+        "value": "8 settings including twinkle and fade"
+      },
+      {
+        "name": "Timer Function",
+        "value": "6 hours on, 18 hours off cycle"
+      },
+      {
+        "name": "Wire Color",
+        "value": "Green wire blends with decorations"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "PartyHost",
+        "rating": 5,
+        "date": "2025-09-10",
+        "comment": "Beautiful lighting effects, battery life is great",
+        "helpful": 29
+      }
+    ]
+  },
+  {
+    "categoryId": 21,
+    "sku": "PT-2102-PLT-1",
+    "description": "Elegant disposable plates with gold dot pattern for upscale party presentation. Heavy-duty construction prevents bending while maintaining sophisticated appearance.",
+    "specifications": [
+      {
+        "name": "Material",
+        "value": "Heavy-duty paper with glossy finish"
+      },
+      {
+        "name": "Design",
+        "value": "White with metallic gold polka dots"
+      },
+      {
+        "name": "Strength",
+        "value": "Cut-resistant, leak-resistant coating"
+      },
+      {
+        "name": "Microwave Safe",
+        "value": "Suitable for reheating food"
+      },
+      {
+        "name": "Eco-Friendly",
+        "value": "Recyclable and compostable"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "ElegantEntertaining",
+        "rating": 4,
+        "date": "2025-09-13",
+        "comment": "Beautiful design, very sturdy plates",
+        "helpful": 24
+      }
+    ]
+  },
+  {
+    "categoryId": 19,
+    "product_details": [
+      {
+        "sku": "LE-1901-MIC-1",
+        "description": "Digital microscope with HD camera for educational and research applications. LCD screen allows multiple viewers and USB connectivity enables computer integration for documentation.",
+        "specifications": [
+          {
+            "name": "Optical System",
+            "value": "Achromatic objectives with LED illumination"
+          },
+          {
+            "name": "Camera Resolution",
+            "value": "1080p HD with 5MP sensor"
+          },
+          {
+            "name": "Display",
+            "value": "7-inch LCD screen with controls"
+          },
+          {
+            "name": "Connectivity",
+            "value": "USB output for computer connection"
+          },
+          {
+            "name": "Applications",
+            "value": "Education, research, quality control"
+          }
+        ],
+        "reviews": [
+          {
+            "userName": "ScienceTeacher",
+            "rating": 5,
+            "date": "2025-09-15",
+            "comment": "Students love seeing specimens on the screen!",
+            "helpful": 28
+          }
+        ]
+      },
+      {
+        "sku": "LE-1901-BAL-1",
+        "description": "Precision analytical balance with automatic calibration and multiple weighing units. Professional-grade accuracy for laboratory research and analytical chemistry applications.",
+        "specifications": [
+          {
+            "name": "Weighing Range",
+            "value": "0.01g to 2000g capacity"
+          },
+          {
+            "name": "Accuracy",
+            "value": "\u00c2\u00b10.01g precision"
+          },
+          {
+            "name": "Calibration",
+            "value": "Automatic internal calibration"
+          },
+          {
+            "name": "Display",
+            "value": "Large LCD with multiple units"
+          },
+          {
+            "name": "Features",
+            "value": "Draft shield, RS-232 interface"
+          }
+        ],
+        "reviews": [
+          {
+            "userName": "LabTechnician",
+            "rating": 4,
+            "date": "2025-09-12",
+            "comment": "Very accurate, easy calibration process",
+            "helpful": 21
+          }
+        ]
+      },
+      {
+        "sku": "LE-1901-HOT-1",
+        "description": "Digital hot plate stirrer with precise temperature and speed control. Ceramic heating surface with magnetic stirring capability for safe and efficient laboratory heating applications.",
+        "specifications": [
+          {
+            "name": "Temperature Range",
+            "value": "Ambient to 380\u00c2\u00b0C"
+          },
+          {
+            "name": "Heating Surface",
+            "value": "6-inch ceramic-coated aluminum"
+          },
+          {
+            "name": "Stirring Speed",
+            "value": "100-1500 RPM variable"
+          },
+          {
+            "name": "Control System",
+            "value": "Digital display with precise adjustment"
+          },
+          {
+            "name": "Safety Features",
+            "value": "Over-temperature protection, hot surface indicator"
+          }
+        ],
+        "reviews": [
+          {
+            "userName": "ChemistryLab",
+            "rating": 5,
+            "date": "2025-09-10",
+            "comment": "Precise temperature control, excellent stirring",
+            "helpful": 25
+          }
+        ]
+      },
+      {
+        "sku": "SE-1902-GOG-1",
+        "description": "Chemical splash safety goggles with anti-fog coating and ventilation system. Comfortable fit over prescription glasses with adjustable strap for extended laboratory use.",
+        "specifications": [
+          {
+            "name": "Protection Level",
+            "value": "Chemical splash and impact resistant"
+          },
+          {
+            "name": "Lens Treatment",
+            "value": "Anti-fog coating with UV protection"
+          },
+          {
+            "name": "Ventilation",
+            "value": "Indirect vent system prevents fogging"
+          },
+          {
+            "name": "Fit",
+            "value": "Over-glasses design with adjustable strap"
+          },
+          {
+            "name": "Standards",
+            "value": "ANSI Z87.1+ certified"
+          }
+        ],
+        "reviews": [
+          {
+            "userName": "SafetyOfficer",
+            "rating": 4,
+            "date": "2025-09-13",
+            "comment": "Good protection, comfortable for long wear",
+            "helpful": 19
+          }
+        ]
+      },
+      {
+        "sku": "SE-1902-GLV-1",
+        "description": "Chemical-resistant nitrile gloves with extended cuff protection. Powder-free and textured surface provide excellent grip and dexterity for laboratory chemical handling.",
+        "specifications": [
+          {
+            "name": "Material",
+            "value": "Chemical-resistant nitrile"
+          },
+          {
+            "name": "Length",
+            "value": "12-inch extended cuff"
+          },
+          {
+            "name": "Texture",
+            "value": "Textured fingertips for enhanced grip"
+          },
+          {
+            "name": "Features",
+            "value": "Powder-free, ambidextrous"
+          },
+          {
+            "name": "Chemical Resistance",
+            "value": "Wide range of acids, bases, solvents"
+          }
+        ],
+        "reviews": [
+          {
+            "userName": "LabWorker",
+            "rating": 5,
+            "date": "2025-09-11",
+            "comment": "Excellent protection, good dexterity",
+            "helpful": 23
+          }
+        ]
+      },
+      {
+        "sku": "SE-1902-MSK-1",
+        "description": "Half-face respirator with replaceable P95 filters for protection against dust, fumes, and particles. Comfortable silicone face seal with adjustable head straps.",
+        "specifications": [
+          {
+            "name": "Filter Type",
+            "value": "P95 particulate filters"
+          },
+          {
+            "name": "Protection Level",
+            "value": "95% filtration efficiency"
+          },
+          {
+            "name": "Face Seal",
+            "value": "Soft silicone for comfortable fit"
+          },
+          {
+            "name": "Adjustability",
+            "value": "4-point head strap system"
+          },
+          {
+            "name": "Maintenance",
+            "value": "Replaceable filters and cartridges"
+          }
+        ],
+        "reviews": [
+          {
+            "userName": "IndustrialHygienist",
+            "rating": 4,
+            "date": "2025-09-09",
+            "comment": "Good fit test, comfortable for extended use",
+            "helpful": 20
+          }
+        ]
+      },
+      {
+        "sku": "MT-1903-CAL-1",
+        "description": "Digital caliper with precision measurement capability and easy-to-read LCD display. Stainless steel construction with smooth sliding action for accurate dimensional measurements.",
+        "specifications": [
+          {
+            "name": "Measurement Range",
+            "value": "0-6 inches (0-150mm)"
+          },
+          {
+            "name": "Resolution",
+            "value": "0.0005 inch (0.01mm)"
+          },
+          {
+            "name": "Display",
+            "value": "Large LCD with inch/metric conversion"
+          },
+          {
+            "name": "Construction",
+            "value": "Hardened stainless steel"
+          },
+          {
+            "name": "Features",
+            "value": "Data output port, auto shut-off"
+          }
+        ],
+        "reviews": [
+          {
+            "userName": "QualityControl",
+            "rating": 5,
+            "date": "2025-09-14",
+            "comment": "Very precise measurements, well built",
+            "helpful": 26
+          }
+        ]
+      },
+      {
+        "sku": "MT-1903-MUL-1",
+        "description": "True RMS digital multimeter with backlit display for electrical measurements. Auto-ranging capability with safety features for professional electrical testing and troubleshooting.",
+        "specifications": [
+          {
+            "name": "Measurement Types",
+            "value": "Voltage, current, resistance, frequency"
+          },
+          {
+            "name": "True RMS",
+            "value": "Accurate AC measurements"
+          },
+          {
+            "name": "Display",
+            "value": "6000 count with backlight"
+          },
+          {
+            "name": "Safety Rating",
+            "value": "CAT III 600V, CAT IV 300V"
+          },
+          {
+            "name": "Features",
+            "value": "Auto-ranging, data hold, continuity beeper"
+          }
+        ],
+        "reviews": [
+          {
+            "userName": "Electrician",
+            "rating": 4,
+            "date": "2025-09-08",
+            "comment": "Reliable meter, good safety features",
+            "helpful": 18
+          }
+        ]
+      },
+      {
+        "sku": "MT-1903-THE-1",
+        "description": "Non-contact infrared thermometer with laser targeting for safe temperature measurement. Fast response time and wide measurement range suitable for industrial and laboratory applications.",
+        "specifications": [
+          {
+            "name": "Temperature Range",
+            "value": "-50\u00c2\u00b0C to 550\u00c2\u00b0C (-58\u00c2\u00b0F to 1022\u00c2\u00b0F)"
+          },
+          {
+            "name": "Accuracy",
+            "value": "\u00c2\u00b12% or \u00c2\u00b12\u00c2\u00b0C"
+          },
+          {
+            "name": "Response Time",
+            "value": "Less than 500ms"
+          },
+          {
+            "name": "Laser Targeting",
+            "value": "Single point laser for precise aiming"
+          },
+          {
+            "name": "Display",
+            "value": "Backlit LCD with max/min/average"
+          }
+        ],
+        "reviews": [
+          {
+            "userName": "MaintenanceTech",
+            "rating": 5,
+            "date": "2025-09-07",
+            "comment": "Fast and accurate, great for equipment monitoring",
+            "helpful": 24
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "categoryId": 21,
+    "sku": "PT-2102-CUT-1",
+    "description": "Premium plastic cutlery set with metallic silver finish for formal party dining. Heavyweight construction provides durability while maintaining elegant appearance.",
+    "specifications": [
+      {
+        "name": "Utensil Types",
+        "value": "Forks, knives, spoons, teaspoons"
+      },
+      {
+        "name": "Construction",
+        "value": "Heavy-weight polystyrene plastic"
+      },
+      {
+        "name": "Finish",
+        "value": "Metallic silver coating"
+      },
+      {
+        "name": "Count Distribution",
+        "value": "40 each of 4 utensil types"
+      },
+      {
+        "name": "Durability",
+        "value": "Cut-resistant, won't bend or break"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "WeddingPlanner",
+        "rating": 5,
+        "date": "2025-09-11",
+        "comment": "Looks like real silverware, very impressive!",
+        "helpful": 31
+      }
+    ]
+  },
+  {
+    "categoryId": 21,
+    "sku": "PT-2102-NAP-1",
+    "description": "Decorative cocktail napkins with floral pattern for elegant party presentation. 3-ply construction provides absorbency while maintaining sophisticated design aesthetic.",
+    "specifications": [
+      {
+        "name": "Design",
+        "value": "Watercolor floral pattern in soft pastels"
+      },
+      {
+        "name": "Construction",
+        "value": "3-ply for superior absorbency"
+      },
+      {
+        "name": "Fold Style",
+        "value": "1/4 fold cocktail size"
+      },
+      {
+        "name": "Print Quality",
+        "value": "Food-safe inks, fade-resistant"
+      },
+      {
+        "name": "Versatility",
+        "value": "Suitable for desserts, cocktails, appetizers"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "HostessWithMostess",
+        "rating": 4,
+        "date": "2025-09-09",
+        "comment": "Lovely pattern, good quality napkins",
+        "helpful": 22
+      }
+    ]
+  },
+  {
+    "categoryId": 21,
+    "sku": "PF-2103-BAG-1",
+    "description": "Thank you party favor bags with handles for easy carrying. Kraft paper construction with elegant design perfect for wedding favors, birthday treats, and special occasions.",
+    "specifications": [
+      {
+        "name": "Material",
+        "value": "Kraft paper with twisted handles"
+      },
+      {
+        "name": "Design",
+        "value": "Thank You script with decorative border"
+      },
+      {
+        "name": "Capacity",
+        "value": "Holds 4-6 small favor items"
+      },
+      {
+        "name": "Handle Style",
+        "value": "Twisted paper handles for easy carrying"
+      },
+      {
+        "name": "Eco-Friendly",
+        "value": "Recyclable kraft paper construction"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "FavorFairy",
+        "rating": 5,
+        "date": "2025-09-08",
+        "comment": "Perfect size for party favors, guests loved them",
+        "helpful": 27
+      }
+    ]
+  },
+  {
+    "categoryId": 21,
+    "sku": "PF-2103-TOY-1",
+    "description": "Assorted small toys and trinkets perfect for party favor bags and prizes. Age-appropriate selection includes puzzles, stickers, mini games, and novelty items.",
+    "specifications": [
+      {
+        "name": "Toy Variety",
+        "value": "20 different types of small toys"
+      },
+      {
+        "name": "Age Range",
+        "value": "Suitable for children 3-12 years"
+      },
+      {
+        "name": "Safety Standards",
+        "value": "Non-toxic materials, CPSIA compliant"
+      },
+      {
+        "name": "Packaging",
+        "value": "Individual wrapped items for hygiene"
+      },
+      {
+        "name": "Theme Variety",
+        "value": "Gender-neutral selection"
+      }
+    ],
+    "reviews": [
+      {
+        "userName": "PartyOrganizer",
+        "rating": 4,
+        "date": "2025-09-07",
+        "comment": "Great variety, kids really enjoyed the prizes",
+        "helpful": 25
+      }
+    ]
+  }
+]

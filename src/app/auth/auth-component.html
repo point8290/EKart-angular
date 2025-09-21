@@ -1,0 +1,80 @@
+<div class="auth-page">
+  <div class="logo-container"></div>
+  <div class="auth-container">
+    <div class="form-container">
+      <div class="greetings">
+        <ng-container *ngIf="isLoginMode">
+          <h1>Welcome Back!</h1>
+          <div class="description">Login to shop amazing items</div>
+        </ng-container>
+        <ng-container *ngIf="!isLoginMode">
+          <h1>Join Us Today!</h1>
+          <div class="description">Create an account to get started.</div>
+        </ng-container>
+      </div>
+
+      <div class="form-header">
+        <button
+          class="federated-login-btn google-login-btn"
+          [disabled]="authForm.invalid"
+        >
+          <span class="google-icon">G</span> Google
+        </button>
+        <button
+          class="federated-login-btn apple-login-btn"
+          [disabled]="authForm.invalid"
+        >
+          <span class="apple-icon">A</span> Apple
+        </button>
+      </div>
+      <div class="divider">
+        <span class="divider-text">OR</span>
+      </div>
+      <div class="form-wrapper">
+        <form [formGroup]="authForm" (ngSubmit)="onSubmit()">
+          <div>
+            <label for="email">Email:</label>
+            <input id="email" formControlName="email" type="email" />
+            <div
+              class="error-msg"
+              *ngIf="authForm.get('email')?.invalid && authForm.get('email')?.touched"
+            >
+              Please enter a valid email.
+            </div>
+          </div>
+
+          <div>
+            <label for="password">Password:</label>
+            <input id="password" formControlName="password" type="password" />
+            <div
+              class="error-msg"
+              *ngIf="authForm.get('password')?.invalid && authForm.get('password')?.touched"
+            >
+              Password must be at least 6 characters long.
+            </div>
+          </div>
+
+          <button
+            type="submit"
+            class="submit-btn"
+            [disabled]="authForm.invalid"
+          >
+            {{ isLoginMode ? 'Login' : 'Sign Up' }}
+          </button>
+        </form>
+
+        <button class="link-btn" (click)="onSwitchMode()">
+          <ng-container *ngIf="isLoginMode">
+            Don't have an account? <span class="link">Sign Up</span>
+          </ng-container>
+          <ng-container *ngIf="!isLoginMode">
+            Already have an account? <span class="link">Login</span>
+          </ng-container>
+        </button>
+
+        <div *ngIf="isLoading">Loading...</div>
+        <div *ngIf="errorMessage">{{ errorMessage }}</div>
+      </div>
+    </div>
+  </div>
+</div>

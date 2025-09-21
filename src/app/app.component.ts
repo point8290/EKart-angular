@@ -8,10 +8,24 @@ import { SidenavService } from './shared/sidenav-service/sidenav.service';
 })
 export class AppComponent implements AfterViewInit {
   @ViewChild('sidenav') sidenav!: MatSidenav;
-
+  private currentPageComponent: any;
+  isLoggedIn = !!localStorage.getItem('token');
   constructor(private sidenavService: SidenavService) {}
 
   ngAfterViewInit(): void {
     this.sidenavService.setSidenav(this.sidenav);
+  }
+
+  onRouteActivate(componentRef: any) {
+    this.currentPageComponent = componentRef;
+  }
+
+  onHeaderSearch(term: string) {
+    if (
+      this.currentPageComponent &&
+      typeof this.currentPageComponent.onSearch === 'function'
+    ) {
+      this.currentPageComponent.onSearch(term);
+    }
   }
 }

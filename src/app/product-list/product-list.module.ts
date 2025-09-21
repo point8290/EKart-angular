@@ -1,9 +1,12 @@
 import { NgModule } from '@angular/core';
+import { CommonModule } from '@angular/common';
 import { ProductCardComponent } from '../product-card/product-card.component';
+import { ProductListComponent } from './product-list.component';
+
 @NgModule({
-  declarations: [ProductCardComponent],
-  imports: [],
+  declarations: [ProductListComponent, ProductCardComponent],
+  imports: [CommonModule],
   providers: [],
-  exports: [ProductCardComponent],
+  exports: [ProductListComponent, ProductCardComponent],
 })
 export class ProductListModule {}

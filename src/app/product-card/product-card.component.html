@@ -1,6 +1,4 @@
-<div class="product-card">
+<div class="product-card" (click)="goToItemList()" style="cursor: pointer">
   <img [src]="product.imagePath" [alt]="product.name" />
-  <h3>{{ product.name }}</h3>
-  <p>{{ product.description }}</p>
-  <span class="price">{{ product.price }}</span>
+  <h3 class="product-name">{{ product.name }}</h3>
 </div>

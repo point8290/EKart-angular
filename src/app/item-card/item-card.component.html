@@ -1,0 +1,47 @@
+<div class="item-card" (click)="viewDetails()">
+  <div class="item-image">
+    <img [src]="item.images[0]" [alt]="item.name" />
+  </div>
+  <div class="item-content">
+    <h3>{{ item.name }}</h3>
+
+    <div
+      class="variants-container"
+      *ngIf="item.variants && item.variants.length > 0"
+    >
+      <div class="variants-grid">
+        <div class="variant-pill" *ngFor="let variant of item.variants">
+          <span class="variant-type">{{ variant.type | titlecase }}</span>
+          <span class="variant-value">{{ variant.value }}</span>
+        </div>
+      </div>
+
+      <div class="price-stock">
+        <span class="price">${{ item.price | number : "1.2-2" }}</span>
+        <span class="stock" [class.low-stock]="item.stock < 10">
+          <i class="fas fa-box"></i>
+          {{ item.stock }} in stock
+        </span>
+      </div>
+    </div>
+
+    <div class="action-buttons">
+      <button
+        class="add-to-cart"
+        [disabled]="!item || item.stock === 0"
+        (click)="onAddToCart()"
+      >
+        <i class="fas fa-shopping-cart"></i>
+        Add to Cart
+      </button>
+      <button
+        class="buy-now"
+        [disabled]="!item || item.stock === 0"
+        (click)="onBuyNow()"
+      >
+        <i class="fas fa-bolt"></i>
+        Buy Now
+      </button>
+    </div>
+  </div>
+</div>
