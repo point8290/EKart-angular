@@ -59,6 +59,10 @@
         }
 
         .federated-login-btn {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
           width: 24%;
           padding: 0.75rem 2rem;
           box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
@@ -68,14 +72,18 @@
           font-weight: 500;
           cursor: pointer;
           margin: 0.5rem 1rem;
+          &:hover {
+            transition: box-shadow 0.3s ease;
+          }
         }
 
         .apple-login-btn {
           .apple-icon {
-            background: black;
-            color: white;
-            border-radius: 50%;
-            padding: 0.2rem 0.5rem;
+            background: url("../../assets/logos/apple-icon.svg") no-repeat
+              center;
+            background-size: contain;
+            width: 25px;
+            height: 25px;
             margin-right: 0.5rem;
           }
           &:hover {
@@ -84,14 +92,16 @@
         }
         .google-login-btn {
           .google-icon {
-            background: #f44336;
-            color: white;
-            border-radius: 50%;
-            padding: 0.2rem 0.5rem;
+            background: url("../../assets/logos/google-icon.svg") no-repeat
+              center;
+            background-size: contain;
+            display: inline-block;
+            width: 25px;
+            height: 25px;
             margin-right: 0.5rem;
+            vertical-align: middle;
           }
           &:hover {
-            transition: box-shadow 0.8s ease;
             box-shadow: 0 0 5px rgba(163, 50, 36, 0.5);
           }
         }
